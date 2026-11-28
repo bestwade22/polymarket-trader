@@ -18758,5 +18758,21 @@
     "floor_price": 0.96,
     "current_mid": 0.505,
     "reason": "tier2"
+  },
+  {
+    "market_id": "0xc2c1f5477edf5ab07b0878e54575a7de00407ec131375b658727fa74cd5b8ba2",
+    "token_id": "96073105429686062130685018152278916967990466418144980535319751409593844834999",
+    "order_id": "0x4640113f6eb9a06f9e8853a3f0ef462e02d4caac5c1fef658c6c9d1e020b894f",
+    "sold_at": "2026-11-28T15:00:24.279621+00:00",
+    "action": "sell_order_placed",
+    "strategy": "sell_win",
+    "event_slug": "highest-temperature-in-madrid-on-november-28-2026",
+    "price": 0.96,
+    "size": 10.0,
+    "avg_buy_price": 0.481,
+    "tier": "tier2",
+    "floor_price": 0.96,
+    "current_mid": 0.278,
+    "reason": "tier2"
   }
 ]
