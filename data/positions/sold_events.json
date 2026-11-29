@@ -18918,5 +18918,21 @@
     "floor_price": 0.94,
     "current_mid": 0.485,
     "reason": "tier1"
+  },
+  {
+    "market_id": "0xf131a8baa81c1eefb22fd3efe0734003112348667fbedf4338428091b267fcc3",
+    "token_id": "426815078239302478317592285121146084289565710003249849169417966102316892577",
+    "order_id": "0x330d92f3622a727bccc40095bfa602d407e1ad60377c1195d54ee5ef20721534",
+    "sold_at": "2026-11-29T21:00:23.024549+00:00",
+    "action": "sell_order_placed",
+    "strategy": "sell_win",
+    "event_slug": "highest-temperature-in-atlanta-on-november-29-2026",
+    "price": 0.96,
+    "size": 10.0,
+    "avg_buy_price": 0.46,
+    "tier": "tier2",
+    "floor_price": 0.96,
+    "current_mid": 0.375,
+    "reason": "tier2"
   }
 ]
