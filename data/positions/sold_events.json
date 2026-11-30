@@ -18950,5 +18950,37 @@
     "floor_price": 0.98,
     "current_mid": 0.35,
     "reason": "tier3"
+  },
+  {
+    "market_id": "0x5af3a12adac50e30afe1f8e512469086ec474ea646e8034594d9d61f9b855b50",
+    "token_id": "78123365758499056749380733267258260683503755949029986332097114180496428028083",
+    "order_id": "0xdc4b4b41cbcc666aa3b2712f5e6e120133e0e301d320a40209527cdc5e73a7f1",
+    "sold_at": "2026-11-30T07:00:24.926482+00:00",
+    "action": "sell_order_placed",
+    "strategy": "sell_win",
+    "event_slug": "highest-temperature-in-beijing-on-november-30-2026",
+    "price": 0.94,
+    "size": 10.0,
+    "avg_buy_price": 0.64,
+    "tier": "tier1",
+    "floor_price": 0.94,
+    "current_mid": 0.845,
+    "reason": "tier1"
+  },
+  {
+    "market_id": "0x3a1aaafcf7dd6683fac57dd3c164a225625bece63725b0607a274a8a1319f803",
+    "token_id": "1985406728005627407550705782742080487620957633077539214058405912616154921337",
+    "order_id": "0xe8e2d8a4095c372493b17ed9d14925615d337ff0a2209728f231cd10ede85858",
+    "sold_at": "2026-11-30T07:00:26.134059+00:00",
+    "action": "sell_order_placed",
+    "strategy": "sell_win",
+    "event_slug": "highest-temperature-in-chengdu-on-november-30-2026",
+    "price": 0.94,
+    "size": 10.0,
+    "avg_buy_price": 0.65,
+    "tier": "tier1",
+    "floor_price": 0.94,
+    "current_mid": 0.79,
+    "reason": "tier1"
   }
 ]
