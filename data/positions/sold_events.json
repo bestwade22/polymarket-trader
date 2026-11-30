@@ -18982,5 +18982,37 @@
     "floor_price": 0.94,
     "current_mid": 0.79,
     "reason": "tier1"
+  },
+  {
+    "market_id": "0xfd754edebd3c581999645023efbdb034ca753cb3557637bd733deeb5697b97d0",
+    "token_id": "23623778136286293071156113790164587066151994749204067093682833929801780370343",
+    "order_id": "0x991928fb89c8cda60a8d7b3ff80f62e18dd4c4985036fd5e35611512abd96f12",
+    "sold_at": "2026-11-30T14:00:24.753096+00:00",
+    "action": "sell_order_placed",
+    "strategy": "sell_win",
+    "event_slug": "highest-temperature-in-munich-on-november-30-2026",
+    "price": 0.94,
+    "size": 10.0,
+    "avg_buy_price": 0.69,
+    "tier": "tier1",
+    "floor_price": 0.94,
+    "current_mid": 0.76,
+    "reason": "tier1"
+  },
+  {
+    "market_id": "0x5b61e59389deaa9e184b78f59939d0c067e2bf0b90f02b6104959cf566729844",
+    "token_id": "28015853052986837010221254861549588201683852795555490718903724254216228594527",
+    "order_id": "0x6e98f714bdda2953fbb778e35d8cdcf16ffbe4ad661f55f108092331ec16cd9f",
+    "sold_at": "2026-11-30T14:00:25.963308+00:00",
+    "action": "sell_order_placed",
+    "strategy": "sell_win",
+    "event_slug": "highest-temperature-in-madrid-on-november-30-2026",
+    "price": 0.94,
+    "size": 10.0,
+    "avg_buy_price": 0.46,
+    "tier": "tier1",
+    "floor_price": 0.94,
+    "current_mid": 0.565,
+    "reason": "tier1"
   }
 ]
