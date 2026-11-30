@@ -1,0 +1,55 @@
+{
+  "run_at": "2026-11-30T23:16:10.541310+00:00",
+  "strategy": "highest_yes",
+  "selections": [],
+  "skipped_bought": [
+    {
+      "event_id": "1472424",
+      "city": "Seattle",
+      "market_id": "7415734",
+      "group_item_title": "56-57\u00b0F",
+      "event_slug": "highest-temperature-in-seattle-on-november-30-2026",
+      "reason": "yes_price_max",
+      "selection_price": 0.9435,
+      "yes_price_max": 0.7,
+      "forecast_temp_f": 56,
+      "forecast_temp_c": 13,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 57,
+      "forecast_wu_temp_c": 14,
+      "forecast_delta_c": -0.33
+    },
+    {
+      "event_id": "1472429",
+      "city": "Los Angeles",
+      "market_id": "7415756",
+      "group_item_title": "68-69\u00b0F",
+      "event_slug": "highest-temperature-in-los-angeles-on-november-30-2026",
+      "reason": "yes_price_max",
+      "selection_price": 0.954,
+      "yes_price_max": 0.7,
+      "forecast_temp_f": 69,
+      "forecast_temp_c": 21,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 68,
+      "forecast_wu_temp_c": 20,
+      "forecast_delta_c": 1.0
+    },
+    {
+      "event_id": "1472430",
+      "city": "San Francisco",
+      "market_id": "7415768",
+      "group_item_title": "60-61\u00b0F",
+      "event_slug": "highest-temperature-in-san-francisco-on-november-30-2026",
+      "reason": "yes_price_max",
+      "selection_price": 0.915,
+      "yes_price_max": 0.7,
+      "forecast_temp_f": 60,
+      "forecast_temp_c": 16,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 63,
+      "forecast_wu_temp_c": 17,
+      "forecast_delta_c": 0.44
+    }
+  ]
+}
