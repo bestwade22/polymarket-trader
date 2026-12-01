@@ -19046,5 +19046,37 @@
     "floor_price": 0.94,
     "current_mid": 0.315,
     "reason": "tier1"
+  },
+  {
+    "market_id": "0x6042ce7862bb32297a24bfa49b4a7d53e709f7f319faa182cb08424f021b0062",
+    "token_id": "11896433613923755579576532503787295203189830554595308378237540153846112065591",
+    "order_id": "0x57e1f330d35ff02a5cae9c27aa6943fd401cfa92a8177aa436b9bd3c7dcdf86c",
+    "sold_at": "2026-12-01T14:00:23.601217+00:00",
+    "action": "sell_order_placed",
+    "strategy": "sell_win",
+    "event_slug": "highest-temperature-in-milan-on-december-1-2026",
+    "price": 0.994,
+    "size": 10.0,
+    "avg_buy_price": 0.53,
+    "tier": "tier1",
+    "floor_price": 0.94,
+    "current_mid": 0.994,
+    "reason": "tier1"
+  },
+  {
+    "market_id": "0x36d44c5872b8157bb7740ba8aedc63e88eae18a5951f17a23f3fd88528a76142",
+    "token_id": "97866286607272186644384146138864364539978520731590412876984957429021042979577",
+    "order_id": "0xfc8d271ede786999997ecea8974265c4eb3a56c622d6b03b9ebf883281eb82b2",
+    "sold_at": "2026-12-01T14:00:24.937467+00:00",
+    "action": "sell_order_placed",
+    "strategy": "sell_win",
+    "event_slug": "highest-temperature-in-paris-on-december-1-2026",
+    "price": 0.94,
+    "size": 10.0,
+    "avg_buy_price": 0.65,
+    "tier": "tier1",
+    "floor_price": 0.94,
+    "current_mid": 0.685,
+    "reason": "tier1"
   }
 ]
