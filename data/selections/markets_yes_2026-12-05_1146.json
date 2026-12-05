@@ -1,0 +1,71 @@
+{
+  "run_at": "2026-12-05T11:46:16.116017+00:00",
+  "strategy": "highest_yes",
+  "selections": [],
+  "skipped_bought": [
+    {
+      "event_id": "1498973",
+      "city": "Ankara",
+      "market_id": "7552528",
+      "group_item_title": "6\u00b0C",
+      "event_slug": "highest-temperature-in-ankara-on-december-5-2026",
+      "reason": "yes_price_max",
+      "selection_price": 0.7665,
+      "yes_price_max": 0.7,
+      "forecast_temp_f": 45,
+      "forecast_temp_c": 7,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 43,
+      "forecast_wu_temp_c": 6,
+      "forecast_delta_c": 1.0
+    },
+    {
+      "event_id": "1499023",
+      "city": "Moscow",
+      "market_id": "7552749",
+      "group_item_title": "-5\u00b0C",
+      "event_slug": "highest-temperature-in-moscow-on-december-5-2026",
+      "reason": "yes_price_max",
+      "selection_price": 0.76,
+      "yes_price_max": 0.7,
+      "forecast_temp_f": 25,
+      "forecast_temp_c": -4,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 23,
+      "forecast_wu_temp_c": -5,
+      "forecast_delta_c": -9.0
+    },
+    {
+      "event_id": "1499024",
+      "city": "Istanbul",
+      "market_id": "7552759",
+      "group_item_title": "7\u00b0C",
+      "event_slug": "highest-temperature-in-istanbul-on-december-5-2026",
+      "reason": "yes_price_max",
+      "selection_price": 0.9945,
+      "yes_price_max": 0.7,
+      "forecast_temp_f": 45,
+      "forecast_temp_c": 7,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 41,
+      "forecast_wu_temp_c": 5,
+      "forecast_delta_c": 0.0
+    },
+    {
+      "event_id": "1499030",
+      "city": "Jeddah",
+      "market_id": "7552826",
+      "group_item_title": "30\u00b0C",
+      "event_slug": "highest-temperature-in-jeddah-on-december-5-2026",
+      "reason": "yes_price_max",
+      "selection_price": 0.993,
+      "yes_price_max": 0.7,
+      "forecast_temp_f": 88,
+      "forecast_temp_c": 31,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 88,
+      "forecast_wu_temp_c": 31,
+      "forecast_delta_c": 1.0
+    }
+  ]
+}
