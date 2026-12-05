@@ -1,0 +1,24 @@
+{
+  "run_at": "2026-12-05T08:45:50.871052+00:00",
+  "strategy": "highest_yes",
+  "selections": [],
+  "skipped_bought": [
+    {
+      "event_id": "1498975",
+      "city": "Lucknow",
+      "market_id": "7552547",
+      "group_item_title": "24\u00b0C",
+      "event_slug": "highest-temperature-in-lucknow-on-december-5-2026",
+      "reason": "open_interest_min",
+      "open_interest": 9805.861192999999,
+      "open_interest_min": 10000.0,
+      "selection_price": 0.68,
+      "forecast_temp_f": 77,
+      "forecast_temp_c": 25,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 75,
+      "forecast_wu_temp_c": 24,
+      "forecast_delta_c": 1.0
+    }
+  ]
+}
