@@ -4,4 +4,5 @@ python-dotenv>=1.0.0
 apscheduler>=3.10.0
 beautifulsoup4>=4.12.0
 # Live trading requires Python >=3.9.10 (3.12+ recommended):
-py-clob-client-v2>=1.0.0
+# 1.2.2+ is required for Polymarket Protocol V2 markets (ExchangeV3 / position_id).
+py-clob-client-v2>=1.2.2

@@ -25,6 +25,7 @@ from src.trade.strategies.base import MarketSelection
 from src.utils.market_parser import (
     get_buy_price,
     get_order_min_size,
+    get_position_id,
     get_sell_price,
     get_tick_size,
     get_yes_token_id,
@@ -39,7 +40,8 @@ def _find_market_in_event(event: dict, token_id: str, market_id: str) -> Optiona
     for market in event.get("markets", []):
         mid = str(market.get("id", ""))
         tid = get_yes_token_id(market)
-        if tid == token_id or (market_id and mid == market_id):
+        pid = get_position_id(market)
+        if tid == token_id or pid == token_id or (market_id and mid == market_id):
             return market
     return None
 
@@ -119,6 +121,7 @@ def selection_from_position(
         strategy="stop_loss",
         event=event,
         market=market,
+        position_id=get_position_id(market),
     )
 
 

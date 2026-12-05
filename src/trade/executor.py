@@ -47,8 +47,8 @@ def _import_clob():
         pass
 
     try:
-        from py_clob_client.client import ClobClient
         from py_clob_client.clob_types import OrderArgs, OrderType, PartialCreateOrderOptions
+        from py_clob_client.client import ClobClient
         from py_clob_client.order_builder.constants import BUY, SELL
 
         return "v1", ClobClient, OrderArgs, OrderType, PartialCreateOrderOptions, BUY, SELL, None
@@ -56,6 +56,26 @@ def _import_clob():
         raise ImportError(
             "Install py-clob-client-v2 (Python >=3.9.10) or py-clob-client for live trading"
         ) from exc
+
+
+def _supports_position_id(order_args_cls) -> bool:
+    """True when the SDK's OrderArgs accepts a Protocol V2 ``position_id``."""
+    try:
+        import inspect
+
+        return "position_id" in inspect.signature(order_args_cls).parameters
+    except (TypeError, ValueError):
+        return False
+
+
+def _supports_exchange_version(options_cls) -> bool:
+    """True when the SDK's PartialCreateOrderOptions accepts an exchange ``version``."""
+    try:
+        import inspect
+
+        return "version" in inspect.signature(options_cls).parameters
+    except (TypeError, ValueError):
+        return False
 
 
 def compute_order_expiration(
@@ -67,6 +87,47 @@ def compute_order_expiration(
         return 0, "GTC"
     now = now_ts if now_ts is not None else int(time.time())
     return now + int(expiry_hours * 3600), "GTD"
+
+
+def _build_order_args(OrderArgs, order_kwargs: dict[str, Any], position_id: Optional[str]):
+    """Order args for the market's protocol version.
+
+    Protocol V2 (Polymarket Protocol V2) markets are traded by position id and
+    settle through ExchangeV3; the SDK selects the V3 signing domain when
+    ``position_id`` is used. CTF markets keep using the token id.
+    """
+    if position_id and _supports_position_id(OrderArgs):
+        kwargs = dict(order_kwargs)
+        kwargs.pop("token_id", None)
+        kwargs["position_id"] = position_id
+        return OrderArgs(**kwargs)
+    return OrderArgs(**order_kwargs)
+
+
+def _build_order_options(
+    PartialCreateOrderOptions,
+    *,
+    tick_size: str,
+    neg_risk: bool,
+    is_v2: bool,
+    position_id: Optional[str] = None,
+):
+    """Order options for the market's protocol version.
+
+    Protocol V2 markets are signed against ExchangeV3 (a single exchange with no
+    neg-risk variant), so ``version=3`` is requested explicitly. Older SDKs
+    without the ``version`` option fall back to the default routing.
+    """
+    if is_v2 and position_id and _supports_exchange_version(PartialCreateOrderOptions):
+        return PartialCreateOrderOptions(
+            tick_size=tick_size,
+            neg_risk=False,
+            version=3,
+        )
+    return PartialCreateOrderOptions(
+        tick_size=tick_size,
+        neg_risk=neg_risk,
+    )
 
 
 def compute_order_expiration_at(expire_at_utc: datetime) -> tuple[int, str]:
@@ -317,10 +378,17 @@ class TradeExecutor:
         }
 
         response = client.create_and_post_order(
-            OrderArgs(**order_kwargs),
-            options=PartialCreateOrderOptions(
+            _build_order_args(
+                OrderArgs,
+                order_kwargs,
+                position_id=selection.position_id,
+            ),
+            options=_build_order_options(
+                PartialCreateOrderOptions,
                 tick_size=selection.tick_size,
                 neg_risk=selection.neg_risk,
+                is_v2=selection.is_v2,
+                position_id=selection.position_id,
             ),
             order_type=order_type,
         )

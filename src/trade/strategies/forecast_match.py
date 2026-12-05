@@ -7,6 +7,7 @@ from src.trade.strategies.base import BaseStrategy, MarketSelection
 from src.utils.market_parser import (
     get_buy_price,
     get_order_min_size,
+    get_position_id,
     get_tick_size,
     get_yes_price,
     get_yes_token_id,
@@ -87,4 +88,5 @@ class ForecastMatchStrategy(BaseStrategy):
             forecast_wu_temp_c=forecast.wu_temp_c,
             event=event,
             market=market,
+            position_id=get_position_id(market),
         )

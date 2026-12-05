@@ -5,7 +5,12 @@ from typing import Any, Optional
 from config.settings import settings
 from src.trade.executor import TradeExecutor, _import_clob
 from src.trade.open_order_checker import collect_event_yes_token_ids
-from src.utils.market_parser import get_yes_token_id, parse_float
+from src.utils.market_parser import (
+    get_position_id,
+    get_yes_token_id,
+    is_v2_market,
+    parse_float,
+)
 
 logger = logging.getLogger(__name__)
 
@@ -55,6 +60,26 @@ def _event_token_market_map(event: dict) -> dict[str, dict]:
     return mapping
 
 
+def _market_asset_id(market: dict) -> str:
+    """Asset id the CLOB tracks this market's Yes holding under.
+
+    Protocol V2 markets are tracked by position id under ``CONDITIONAL-V2``;
+    CTF markets by token id under ``CONDITIONAL``.
+    """
+    return get_position_id(market) or get_yes_token_id(market) or ""
+
+
+def _market_is_v2(market: dict) -> bool:
+    return is_v2_market(market)
+
+
+def _selection_asset_id(sel) -> str:
+    """Asset id the CLOB tracks a selection's Yes holding under."""
+    if getattr(sel, "position_id", None):
+        return str(sel.position_id)
+    return str(sel.yes_token_id)
+
+
 def _holding_record(token_id: str, market: dict, balance: float) -> dict[str, Any]:
     return {
         "token_id": token_id,
@@ -69,51 +94,59 @@ class LivePositionChecker:
 
     def __init__(self, executor: TradeExecutor):
         self.executor = executor
-        self._balance_cache: dict[str, Optional[float]] = {}
+        self._balance_cache: dict[tuple[str, bool], Optional[float]] = {}
 
-    def get_yes_balance(self, token_id: str) -> Optional[float]:
-        """Return Yes shares held, or None when live lookup is unavailable."""
+    def get_yes_balance(self, token_id: str, is_v2: bool = False) -> Optional[float]:
+        """Return Yes shares held, or None when live lookup is unavailable.
+
+        Polymarket Protocol V2 positions are tracked by the CLOB under the
+        ``CONDITIONAL-V2`` asset type, keyed by position id; CTF positions use
+        ``CONDITIONAL`` keyed by token id.
+        """
         if not token_id or not settings.private_key:
             return None
-        cached = self._balance_cache.get(token_id)
-        if cached is not None or token_id in self._balance_cache:
+        cache_key = (str(token_id), bool(is_v2))
+        cached = self._balance_cache.get(cache_key)
+        if cached is not None or cache_key in self._balance_cache:
             return cached
         try:
             version, _, _, _, _, _, _, _ = _import_clob()
             client = self.executor._get_client()
+            asset_type = "CONDITIONAL-V2" if is_v2 else "CONDITIONAL"
             if version == "v2":
-                from py_clob_client_v2 import AssetType, BalanceAllowanceParams
+                from py_clob_client_v2 import BalanceAllowanceParams
 
                 params = BalanceAllowanceParams(
-                    asset_type=AssetType.CONDITIONAL,
+                    asset_type=asset_type,
                     token_id=str(token_id),
                 )
             else:
-                from py_clob_client.clob_types import AssetType, BalanceAllowanceParams
+                from py_clob_client.clob_types import BalanceAllowanceParams
 
                 params = BalanceAllowanceParams(
-                    asset_type=AssetType.CONDITIONAL,
+                    asset_type=asset_type,
                     token_id=str(token_id),
                 )
             response = client.get_balance_allowance(params)
             if not isinstance(response, dict):
                 logger.warning("Unexpected balance response for token %s: %r", token_id, response)
-                self._balance_cache[token_id] = None
+                self._balance_cache[cache_key] = None
                 return None
             balance = parse_conditional_balance(response)
-            self._balance_cache[token_id] = balance
+            self._balance_cache[cache_key] = balance
             return balance
         except Exception as exc:
             logger.warning("Live position check failed for token %s: %s", token_id, exc)
-            self._balance_cache[token_id] = None
+            self._balance_cache[cache_key] = None
             return None
 
     def has_position(
         self,
         token_id: str,
         min_shares: float = MIN_POSITION_SHARES,
+        is_v2: bool = False,
     ) -> tuple[bool, Optional[float]]:
-        balance = self.get_yes_balance(token_id)
+        balance = self.get_yes_balance(token_id, is_v2=is_v2)
         if balance is None:
             return False, None
         return balance >= min_shares, balance
@@ -136,7 +169,9 @@ class LivePositionChecker:
 
         holdings: list[dict[str, Any]] = []
         for token_id, market in token_markets.items():
-            balance = self.get_yes_balance(token_id)
+            balance = self.get_yes_balance(
+                _market_asset_id(market), is_v2=_market_is_v2(market)
+            )
             if balance is None or balance < threshold:
                 continue
             holdings.append(
@@ -167,7 +202,9 @@ def event_position_holdings(
     for token_id, market in _event_token_market_map(event).items():
         if token_id in excluded:
             continue
-        balance = checker.get_yes_balance(token_id)
+        balance = checker.get_yes_balance(
+            _market_asset_id(market), is_v2=_market_is_v2(market)
+        )
         if balance is None:
             balance_unavailable = True
             continue
@@ -192,7 +229,9 @@ def other_market_position_holding(
     for token_id, market in _event_token_market_map(event).items():
         if token_id == exclude_token_id:
             continue
-        balance = checker.get_yes_balance(token_id)
+        balance = checker.get_yes_balance(
+            _market_asset_id(market), is_v2=_market_is_v2(market)
+        )
         if balance is None:
             balance_unavailable = True
             continue
@@ -257,7 +296,9 @@ def filter_selections_without_position(
         city = sel.city or event.get("city", "")
         step_log = event.get("_step_logger")
 
-        selected_balance = checker.get_yes_balance(sel.yes_token_id)
+        selected_balance = checker.get_yes_balance(
+            _selection_asset_id(sel), is_v2=sel.is_v2
+        )
 
         if selected_balance is None:
             other_full, other_partial, balance_unavailable = other_market_position_holding(

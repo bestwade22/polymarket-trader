@@ -118,12 +118,49 @@ def apply_live_prices(market: dict, live: dict) -> dict:
     return updated
 
 
+def get_market_version(market: dict) -> str:
+    """Protocol version of a Gamma market: "v2" (Polymarket Protocol V2) or "v1" (CTF).
+
+    Protocol V2 markets settle through ExchangeV3 and use EIP-712 domain
+    version "3"; CTF markets use the V2 exchange contracts with domain "2".
+    """
+    version = str(market.get("version") or "").strip().lower()
+    return version if version == "v2" else "v1"
+
+
+def is_v2_market(market: dict) -> bool:
+    """True when the market is a Polymarket Protocol V2 market."""
+    return get_market_version(market) == "v2"
+
+
+def get_position_id(market: dict) -> Optional[str]:
+    """Yes-outcome position id of a Protocol V2 market (None for CTF markets).
+
+    Gamma exposes V2 positions under ``positionIds``; for these markets the
+    ids equal the CLOB token ids, so the token id is used as a fallback.
+    """
+    if not is_v2_market(market):
+        return None
+    try:
+        position_ids = parse_json_field(market.get("positionIds", []))
+        if position_ids:
+            return str(position_ids[0])
+    except (TypeError, ValueError, IndexError):
+        pass
+    return get_yes_token_id(market)
+
+
 def get_yes_token_id(market: dict) -> Optional[str]:
     try:
         token_ids = parse_json_field(market.get("clobTokenIds", []))
         return str(token_ids[0]) if token_ids else None
     except (TypeError, ValueError, IndexError):
         return None
+
+
+def get_trading_asset_id(market: dict) -> Optional[str]:
+    """Asset id used to trade a market: Protocol V2 position id, else CTF token id."""
+    return get_position_id(market) or get_yes_token_id(market)
 
 
 def get_order_price(market: dict, source: Optional[str] = None) -> Optional[float]:

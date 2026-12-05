@@ -3,19 +3,23 @@ from typing import Any, Optional
 
 from config.settings import settings
 from src.trade.executor import TradeExecutor, _import_clob
-from src.utils.market_parser import get_yes_token_id
+from src.utils.market_parser import get_position_id, get_yes_token_id
 
 logger = logging.getLogger(__name__)
 
 
 def collect_event_yes_token_ids(event: dict) -> set[str]:
-    """All Yes CLOB token IDs for markets under one city/event."""
-    token_ids: set[str] = set()
+    """All Yes asset IDs for markets under one city/event.
+
+    Protocol V2 orders are tracked by position id while CTF orders are tracked
+    by token id, so both are collected.
+    """
+    asset_ids: set[str] = set()
     for market in event.get("markets", []):
-        token_id = get_yes_token_id(market)
-        if token_id:
-            token_ids.add(str(token_id))
-    return token_ids
+        for asset_id in (get_position_id(market), get_yes_token_id(market)):
+            if asset_id:
+                asset_ids.add(str(asset_id))
+    return asset_ids
 
 
 def _order_asset_id(order: dict[str, Any]) -> Optional[str]:

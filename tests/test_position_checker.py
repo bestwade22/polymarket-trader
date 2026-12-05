@@ -41,7 +41,7 @@ class _FakeChecker(LivePositionChecker):
         super().__init__(executor=object())  # type: ignore[arg-type]
         self._balances = balances
 
-    def get_yes_balance(self, token_id: str):
+    def get_yes_balance(self, token_id: str, is_v2: bool = False):
         if token_id not in self._balances:
             return 0.0
         return self._balances[token_id]
@@ -98,7 +98,7 @@ def test_event_has_position_stops_after_first_hit():
     calls: list[str] = []
 
     class _TrackingChecker(LivePositionChecker):
-        def get_yes_balance(self, token_id: str):
+        def get_yes_balance(self, token_id: str, is_v2: bool = False):
             calls.append(token_id)
             if token_id == "token_yes_92":
                 return 10.0
@@ -228,7 +228,7 @@ def test_filter_selections_checks_selected_market_first_for_full_position():
     calls: list[str] = []
 
     class _TrackingChecker(LivePositionChecker):
-        def get_yes_balance(self, token_id: str):
+        def get_yes_balance(self, token_id: str, is_v2: bool = False):
             calls.append(token_id)
             if token_id == "token_yes_24":
                 return 15.0
@@ -245,7 +245,7 @@ def test_filter_selections_scans_others_only_when_selected_empty():
     calls: list[str] = []
 
     class _TrackingChecker(LivePositionChecker):
-        def get_yes_balance(self, token_id: str):
+        def get_yes_balance(self, token_id: str, is_v2: bool = False):
             calls.append(token_id)
             if token_id == "token_yes_92":
                 return 5.0

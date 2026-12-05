@@ -8,6 +8,7 @@ from src.utils.market_parser import (
     get_buy_price,
     get_gamma_yes_price,
     get_order_min_size,
+    get_position_id,
     get_selection_price,
     get_tick_size,
     get_yes_token_id,
@@ -131,6 +132,7 @@ class HighestYesStrategy(BaseStrategy):
             strategy=self.name,
             event=event,
             market=best_market,
+            position_id=get_position_id(best_market),
         )
 
     def filter_by_yes_price_max(

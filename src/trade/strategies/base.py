@@ -27,6 +27,13 @@ class MarketSelection:
     event: Optional[dict] = None
     market: Optional[dict] = None
     on_edge: Optional[bool] = None
+    position_id: Optional[str] = None
+    """Polymarket Protocol V2 position id; set for V2 markets (ExchangeV3 trading)."""
+
+    @property
+    def is_v2(self) -> bool:
+        """True when the market is a Polymarket Protocol V2 market."""
+        return bool(self.position_id)
 
     def to_dict(self) -> dict[str, Any]:
         data = {
@@ -49,6 +56,9 @@ class MarketSelection:
             "forecast_wu_temp_c": self.forecast_wu_temp_c,
             "on_edge": self.on_edge,
         }
+        if self.position_id:
+            data["position_id"] = self.position_id
+            data["market_version"] = "v2"
         if self.on_edge is None and self.event:
             from src.analysis.edge import is_on_edge
 
