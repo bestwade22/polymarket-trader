@@ -11635,5 +11635,23 @@
     "bought_at": "2026-12-06T21:46:38.898670+00:00",
     "price": 0.899,
     "size": 10
+  },
+  {
+    "event_id": "1509758",
+    "market_id": "7596469",
+    "strategy": "highest_yes",
+    "order_id": "0xb67b25d6fca0bab528fc55d5f7b7d49d2e66c724ed05e2d76c3d04d1d1806e23",
+    "bought_at": "2026-12-07T13:16:55.399402+00:00",
+    "price": 0.58,
+    "size": 10
+  },
+  {
+    "event_id": "1509797",
+    "market_id": "7596557",
+    "strategy": "highest_yes",
+    "order_id": "0x5f7118396b539434724786209fe60d45a46421ed246608eb27488321e0d9f38c",
+    "bought_at": "2026-12-07T13:16:57.033622+00:00",
+    "price": 0.47,
+    "size": 10
   }
 ]
