@@ -19286,5 +19286,37 @@
     "floor_price": 0.98,
     "current_mid": 0.4,
     "reason": "tier3"
+  },
+  {
+    "market_id": "0x02bebdcef1c95d12655c861e2b3b544968000b00000000000000000000000300",
+    "token_id": "1241636648746081105794092459500299171458656412704105512222028986165437137664",
+    "order_id": "0xb98b49b3ab9466186969a427e92e03c920f57847eeba29d37d7de961c11caf4b",
+    "sold_at": "2026-12-07T14:00:23.423574+00:00",
+    "action": "sell_order_placed",
+    "strategy": "sell_win",
+    "event_slug": "highest-temperature-in-munich-on-december-7-2026",
+    "price": 0.94,
+    "size": 10.0,
+    "avg_buy_price": 0.62,
+    "tier": "tier1",
+    "floor_price": 0.94,
+    "current_mid": 0.655,
+    "reason": "tier1"
+  },
+  {
+    "market_id": "0x02f1acfe97f3c62edafc7a72bb89019b20000b00000000000000000000000300",
+    "token_id": "1331629803978663745068538272407788874888076828966034710291269504041574466304",
+    "order_id": "0xf29edcc4f26ffcfc12971e3a2abde51edd6083a1183f3c22092a96c08892bdf9",
+    "sold_at": "2026-12-07T14:00:24.722382+00:00",
+    "action": "sell_order_placed",
+    "strategy": "sell_win",
+    "event_slug": "highest-temperature-in-paris-on-december-7-2026",
+    "price": 0.94,
+    "size": 10.0,
+    "avg_buy_price": 0.47,
+    "tier": "tier1",
+    "floor_price": 0.94,
+    "current_mid": 0.49,
+    "reason": "tier1"
   }
 ]
