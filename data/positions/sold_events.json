@@ -19366,5 +19366,21 @@
     "floor_price": 0.96,
     "current_mid": 0.63,
     "reason": "tier2"
+  },
+  {
+    "market_id": "0x0209630634ad323bdcd5dae2df1ea717fc000b00000000000000000000000400",
+    "token_id": "921210760945038465966891559454639162321635238618061311733324908895779423232",
+    "order_id": "0xba5dc87c7bb42039de6fc74de0c306b9b2b9dd6933b820d73d108ca9bab32adf",
+    "sold_at": "2026-12-08T16:00:27.603739+00:00",
+    "action": "sell_order_placed",
+    "strategy": "sell_win",
+    "event_slug": "highest-temperature-in-paris-on-december-8-2026",
+    "price": 0.98,
+    "size": 10.0,
+    "avg_buy_price": 0.56,
+    "tier": "tier3",
+    "floor_price": 0.98,
+    "current_mid": 0.63,
+    "reason": "tier3"
   }
 ]
