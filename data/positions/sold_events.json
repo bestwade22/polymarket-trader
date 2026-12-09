@@ -19462,5 +19462,21 @@
     "floor_price": 0.96,
     "current_mid": 0.435,
     "reason": "tier2"
+  },
+  {
+    "market_id": "0x02aaf63b4245277912616ea81341ec07b7000b00000000000000000000000800",
+    "token_id": "1206689125396081587657557811015761002824472226114891807778294965268545275904",
+    "order_id": "0xdb13482f5ac5c158e8915f1943288ff70f6a3ded9493bb84628a0cad48a69bf8",
+    "sold_at": "2026-12-09T21:00:24.919122+00:00",
+    "action": "sell_order_placed",
+    "strategy": "sell_win",
+    "event_slug": "highest-temperature-in-austin-on-december-9-2026",
+    "price": 0.94,
+    "size": 10.0,
+    "avg_buy_price": 0.54,
+    "tier": "tier1",
+    "floor_price": 0.94,
+    "current_mid": 0.53,
+    "reason": "tier1"
   }
 ]
