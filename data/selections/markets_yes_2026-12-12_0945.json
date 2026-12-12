@@ -1,0 +1,40 @@
+{
+  "run_at": "2026-12-12T09:45:58.633267+00:00",
+  "strategy": "highest_yes",
+  "selections": [],
+  "skipped_bought": [
+    {
+      "event_id": "1537986",
+      "city": "Lucknow",
+      "market_id": "7717560",
+      "group_item_title": "23\u00b0C",
+      "event_slug": "highest-temperature-in-lucknow-on-december-12-2026",
+      "reason": "yes_price_max",
+      "selection_price": 0.935,
+      "yes_price_max": 0.7,
+      "forecast_temp_f": 75,
+      "forecast_temp_c": 24,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 73,
+      "forecast_wu_temp_c": 23,
+      "forecast_delta_c": 1.0
+    },
+    {
+      "event_id": "1538015",
+      "city": "Karachi",
+      "market_id": "7717881",
+      "group_item_title": "27\u00b0C",
+      "event_slug": "highest-temperature-in-karachi-on-december-12-2026",
+      "reason": "open_interest_min",
+      "open_interest": 5234.513223,
+      "open_interest_min": 10000.0,
+      "selection_price": 0.5,
+      "forecast_temp_f": 82,
+      "forecast_temp_c": 28,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 82,
+      "forecast_wu_temp_c": 28,
+      "forecast_delta_c": 1.0
+    }
+  ]
+}
