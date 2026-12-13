@@ -19558,5 +19558,37 @@
     "floor_price": 0.96,
     "current_mid": 0.14,
     "reason": "tier2"
+  },
+  {
+    "market_id": "0x028a04f6c7701688f40ae6ef4bcfa42f19000b00000000000000000000000600",
+    "token_id": "1148484852241473477496273039234303514940595784365969017268851917113121572352",
+    "order_id": "0x965d4b59c43dcd9bba85cba508f54e262fc3aa6b0ccf7ffd02fd0a1f02c518a1",
+    "sold_at": "2026-12-13T07:00:23.786562+00:00",
+    "action": "sell_order_placed",
+    "strategy": "sell_win",
+    "event_slug": "highest-temperature-in-guangzhou-on-december-13-2026",
+    "price": 0.94,
+    "size": 10.0,
+    "avg_buy_price": 0.601,
+    "tier": "tier1",
+    "floor_price": 0.94,
+    "current_mid": 0.8535,
+    "reason": "tier1"
+  },
+  {
+    "market_id": "0x021d3be7b8562932c3f7c5154917ca62ec000b00000000000000000000000200",
+    "token_id": "956277712240152895482762561809948233681365275389555340026841143197166469632",
+    "order_id": "0xf1ea4039cf05ce2bcb042c766faddb80863f284b98768a3c3e7eb578c6474513",
+    "sold_at": "2026-12-13T07:00:25.494193+00:00",
+    "action": "sell_order_placed",
+    "strategy": "sell_win",
+    "event_slug": "highest-temperature-in-hong-kong-on-december-13-2026",
+    "price": 0.94,
+    "size": 10.0,
+    "avg_buy_price": 0.57,
+    "tier": "tier1",
+    "floor_price": 0.94,
+    "current_mid": 0.645,
+    "reason": "tier1"
   }
 ]
