@@ -1,0 +1,72 @@
+{
+  "run_at": "2026-12-14T09:16:08.796168+00:00",
+  "strategy": "highest_yes",
+  "selections": [
+    {
+      "event_id": "1547905",
+      "city": "Lucknow",
+      "market_id": "7761363",
+      "groupItemTitle": "19\u00b0C",
+      "yes_price": 0.592,
+      "yes_token_id": "1016581626564835994974117320364998838714136053602656039849129245906388910592",
+      "buy_price": 0.699,
+      "share_count": 10,
+      "neg_risk": true,
+      "tick_size": "0.001",
+      "order_min_size": 5,
+      "strategy": "highest_yes",
+      "forecast_temp_f": 70,
+      "forecast_temp_c": 21,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 70,
+      "forecast_wu_temp_c": 21,
+      "on_edge": true,
+      "position_id": "1016581626564835994974117320364998838714136053602656039849129245906388910592",
+      "market_version": "v2",
+      "order_price": 0.592,
+      "selection_price": 0.592,
+      "gamma_yes_price": 0.579,
+      "best_bid": 0.485,
+      "best_ask": 0.699,
+      "spread": 0.214,
+      "clob_buy_price": 0.699,
+      "last_trade_price": 0.678,
+      "midpoint": 0.592,
+      "outcomePrices": [
+        0.579,
+        0.421
+      ],
+      "competitive": 0.9937977085012437,
+      "event_slug": "highest-temperature-in-lucknow-on-december-14-2026",
+      "open_interest": 10465.030052999999,
+      "runner_up_yes": 0.42,
+      "runner_up_temp": "20\u00b0C",
+      "yes_gap": 0.159,
+      "top_yes": 0.579,
+      "order_status": "live",
+      "order_id": "0x0a5695896d1a688d2e0f25d8c68a624c681a2c2adc3cf3b455ccff75541b6796",
+      "dry_run": false,
+      "order_type": "GTD",
+      "expires_at": "2026-12-14T09:41:07+00:00"
+    }
+  ],
+  "skipped_bought": [
+    {
+      "event_id": "1547933",
+      "city": "Karachi",
+      "market_id": "7761675",
+      "group_item_title": "28\u00b0C",
+      "event_slug": "highest-temperature-in-karachi-on-december-14-2026",
+      "reason": "open_interest_min",
+      "open_interest": 3863.8891209999997,
+      "open_interest_min": 10000.0,
+      "selection_price": 0.61,
+      "forecast_temp_f": 82,
+      "forecast_temp_c": 28,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 81,
+      "forecast_wu_temp_c": 27,
+      "forecast_delta_c": 0.0
+    }
+  ]
+}
