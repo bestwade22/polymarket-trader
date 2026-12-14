@@ -19590,5 +19590,21 @@
     "floor_price": 0.94,
     "current_mid": 0.645,
     "reason": "tier1"
+  },
+  {
+    "market_id": "0x023f5d6438241e6d2f980cbe3a86f4e4e1000b00000000000000000000000200",
+    "token_id": "1016581626564835994974117320364998838714136053602656039849129245906388910592",
+    "order_id": "0x534bd269e9847b87773b73cab4f16a66749b5ab928f53a082daf2118e074c17c",
+    "sold_at": "2026-12-14T10:00:26.179021+00:00",
+    "action": "sell_order_placed",
+    "strategy": "sell_win",
+    "event_slug": "highest-temperature-in-lucknow-on-december-14-2026",
+    "price": 0.94,
+    "size": 10.0,
+    "avg_buy_price": 0.592,
+    "tier": "tier1",
+    "floor_price": 0.94,
+    "current_mid": 0.6315,
+    "reason": "tier1"
   }
 ]
