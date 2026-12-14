@@ -274,3 +274,58 @@ class TestSellWinRunner:
         assert result["placed"] == []
         assert any(s["reason"] == "price_too_low" for s in result["skipped"])
         mock_executor_cls.return_value.sell_yes.assert_not_called()
+
+    @patch("src.trade.sell_win_runner.TradeExecutor")
+    @patch("src.trade.sell_win_runner.LiveOpenOrderChecker")
+    @patch("src.trade.sell_win_runner.get_sell_price", return_value=0.96)
+    @patch("src.trade.sell_win_runner.refresh_market_prices")
+    @patch("src.trade.sell_win_runner.resolve_event_for_position")
+    @patch("src.trade.sell_win_runner.fetch_user_positions")
+    def test_skips_when_position_below_market_min_size(
+        self,
+        mock_fetch,
+        mock_resolve,
+        mock_refresh_market,
+        _sell_price,
+        mock_open_checker_cls,
+        mock_executor_cls,
+    ):
+        # Held 2.35 shares but the market minimum order size is 5.
+        market = {
+            "id": "m1",
+            "groupItemTitle": "72-73°F",
+            "clobTokenIds": '["tok1"]',
+            "orderMinSize": 5,
+            "orderPriceMinTickSize": "0.01",
+        }
+        event = {
+            "id": "ev1",
+            "title": "Highest temperature in NYC on June 28?",
+            "slug": "highest-temperature-in-nyc-on-june-28",
+            "city": "NYC",
+            "event_date": "2026-06-28",
+            "timezone": "America/New_York",
+            "markets": [market],
+        }
+        mock_fetch.return_value = [_position(size=2.35)]
+        mock_resolve.return_value = event
+        mock_refresh_market.return_value = market
+        mock_open_checker_cls.return_value = MagicMock()
+        mock_open_checker_cls.return_value.token_has_open_sell_order.return_value = (False, [])
+        mock_executor_cls.return_value = MagicMock(dry_run=False)
+
+        with patch(
+            "src.trade.sell_win_runner.active_sell_win_tier",
+            return_value=(
+                SellWinTier("tier2", time(15, 0), 0.96, time(15, 55)),
+                "ok",
+            ),
+        ):
+            result = run_sell_win_check(dry_run=False, wallet_address="0xabc")
+
+        assert result["placed"] == []
+        assert any(
+            s["reason"] == "below_min_size" and s["sell_size"] == 2.35
+            for s in result["skipped"]
+        )
+        mock_executor_cls.return_value.sell_yes.assert_not_called()

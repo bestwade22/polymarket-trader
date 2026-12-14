@@ -338,6 +338,27 @@ def run_stop_loss_check(
             sell_size = position.size
             if settings.stop_loss_sell_shares is not None:
                 sell_size = min(sell_size, float(settings.stop_loss_sell_shares))
+            min_size = get_order_min_size(market)
+            if sell_size < min_size:
+                skipped.append(
+                    {
+                        "market_id": position.market_id,
+                        "token_id": position.token_id,
+                        "event_slug": position.event_slug,
+                        "reason": "below_min_size",
+                        "sell_size": sell_size,
+                        "order_min_size": min_size,
+                    }
+                )
+                logger.info(
+                    "stop-loss skip: market=%s token=%s reason=below_min_size "
+                    "size=%.2f min=%d",
+                    position.market_id,
+                    position.token_id[:16],
+                    sell_size,
+                    min_size,
+                )
+                continue
 
             has_open_sell, open_sell_orders = open_order_checker.token_has_open_sell_order(
                 position.token_id

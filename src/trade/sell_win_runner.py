@@ -25,7 +25,7 @@ from src.trade.stop_loss_runner import (
     resolve_event_for_position,
     selection_from_position,
 )
-from src.utils.market_parser import get_sell_price
+from src.utils.market_parser import get_order_min_size, get_sell_price
 from src.notify.telegram import notify_sell_win_run
 
 logger = logging.getLogger(__name__)
@@ -310,6 +310,29 @@ def run_sell_win_check(
             sell_size = position.size
             if settings.sell_win_sell_shares is not None:
                 sell_size = min(sell_size, float(settings.sell_win_sell_shares))
+            min_size = get_order_min_size(market)
+            if sell_size < min_size:
+                skipped.append(
+                    {
+                        "market_id": position.market_id,
+                        "token_id": position.token_id,
+                        "event_slug": position.event_slug,
+                        "reason": "below_min_size",
+                        "tier": tier.name,
+                        "sell_size": sell_size,
+                        "order_min_size": min_size,
+                    }
+                )
+                logger.info(
+                    "sell-win skip: market=%s token=%s event_slug=%s "
+                    "reason=below_min_size size=%.2f min=%d",
+                    position.market_id,
+                    position.token_id[:16],
+                    position.event_slug,
+                    sell_size,
+                    min_size,
+                )
+                continue
 
             selection = _selection_for_sell_win(event, market, position, sell_size)
             order_result = executor.sell_yes(
