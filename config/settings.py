@@ -241,14 +241,15 @@ class Settings:
         os.getenv("FORECAST_AGREE_EXTRA_SHARES", "0")
     )
     yes_price_max: float = float(os.getenv("YES_PRICE_MAX", "0.70"))
-    # Tier-1 live stack: skip_bottom7_tz + open_interest>=OPEN_INTEREST_MIN
-    # + buy>=YES_PRICE_MIN. The extra guards (spread / yes-gap / buy bands)
-    # are disabled by default (0 / empty band) and only re-enabled via env.
+    # Tier-1 live stack: skip_bottom7_tz_surviving + spread<0.05 + buy>=0.45.
+    # The extra guards (yes-gap / buy bands) are disabled by default and only
+    # re-enabled via env.
     yes_price_min: float = float(os.getenv("YES_PRICE_MIN", "0.45"))
     # Minimum event open interest required to trade (0 = disabled).
-    open_interest_min: float = float(os.getenv("OPEN_INTEREST_MIN", "10000"))
+    open_interest_min: float = float(os.getenv("OPEN_INTEREST_MIN", "0"))
     # Spread guard: SPREAD_MAX <= 0 disables it.
-    spread_max: float = float(os.getenv("SPREAD_MAX", "0"))
+    # Stack: skip_bottom7_tz_surviving + spread<0.05 + buy>=0.45
+    spread_max: float = float(os.getenv("SPREAD_MAX", "0.05"))
     # Skip when top Yes − runner-up Yes is at or below this (0 = disabled).
     yes_gap_min: float = float(os.getenv("YES_GAP_MIN", "0"))
     # Buy-price band [high_min, high_max): require stricter yes gap (0 gap disables).

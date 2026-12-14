@@ -349,7 +349,7 @@ def test_filter_sweep_surviving_skip_ranks_from_surviving_pool(monkeypatch):
     )
     assert _pred_from_name_parts(LIVE_STACK, late_low, set())
 
-    # Open-interest floor is part of the Tier-1 live stack (fail closed).
+    # Open-interest floor joins the live stack only when OPEN_INTEREST_MIN > 0.
     monkeypatch.setattr("src.analysis.filter_sweep.settings.open_interest_min", 10000)
     low_oi = _rec(
         date="2026-07-05",
@@ -359,7 +359,7 @@ def test_filter_sweep_surviving_skip_ranks_from_surviving_pool(monkeypatch):
         open_interest=9999.0,
         result="win",
     )
-    assert not _pred_from_name_parts(LIVE_STACK, low_oi, set())
+    assert not _pred_from_name_parts(f"{LIVE_STACK} + oi_live", low_oi, set())
     missing_oi = _rec(
         date="2026-07-05",
         city="GoodCity",
@@ -367,7 +367,7 @@ def test_filter_sweep_surviving_skip_ranks_from_surviving_pool(monkeypatch):
         buy_price=0.50,
         result="win",
     )
-    assert not _pred_from_name_parts(LIVE_STACK, missing_oi, set())
+    assert not _pred_from_name_parts(f"{LIVE_STACK} + oi_live", missing_oi, set())
     good_oi = _rec(
         date="2026-07-05",
         city="GoodCity",
@@ -376,7 +376,7 @@ def test_filter_sweep_surviving_skip_ranks_from_surviving_pool(monkeypatch):
         open_interest=10000.0,
         result="win",
     )
-    assert _pred_from_name_parts(LIVE_STACK, good_oi, set())
+    assert _pred_from_name_parts(f"{LIVE_STACK} + oi_live", good_oi, set())
 
 
 def test_skipped_analysis_by_reason(tmp_path: Path):

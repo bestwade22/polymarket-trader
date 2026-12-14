@@ -133,6 +133,9 @@ def test_buy_pass_skips_low_band_before_local_cutoff(monkeypatch):
     from src.simulation import buy_pass as bp
 
     monkeypatch.setattr(bp, "build_event_at_time", _ready_event)
+    # Enable the low buy band so this test exercises the local-time cutoff.
+    monkeypatch.setattr(bp.settings, "buy_band_low_max", 0.50)
+    monkeypatch.setattr(bp.settings, "open_interest_min", 0.0)
     monkeypatch.setattr(
         bp,
         "sample_times_utc_for_event",

@@ -27,9 +27,14 @@ BUY_LIVE = "buy_live"
 YES_GAP_LIVE = "yes_gap_live"
 BUY_BAND_LIVE = "buy_band_live"
 OI_LIVE = "oi_live"
-# Shipped live Lambda stack (Tier-1): timezone denylist from surviving pool
-# + live open-interest floor + live buy band.
-LIVE_STACK = f"{SKIP_TZ_SURVIVING} + {OI_LIVE} + {BUY_LIVE}"
+# Shipped live Lambda stack: timezone denylist from the surviving pool
+# + live spread guard + live buy band. OI is only part of the stack when
+# OPEN_INTEREST_MIN > 0, so the name follows the configured floor.
+LIVE_STACK = (
+    f"{SKIP_TZ_SURVIVING} + {OI_LIVE} + {SPREAD_LIVE} + {BUY_LIVE}"
+    if float(getattr(settings, "open_interest_min", 0.0) or 0.0) > 0
+    else f"{SKIP_TZ_SURVIVING} + {SPREAD_LIVE} + {BUY_LIVE}"
+)
 
 
 @dataclass(frozen=True)

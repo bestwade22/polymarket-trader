@@ -119,9 +119,9 @@ Both selection and orders use **live CLOB book** prices (after `refresh_prices`)
 | `buy_price` / `best_ask` | Lowest ask on the book. |
 | `best_bid` | Highest bid. |
 
-**Default (`highest_yes`):** require the same market to be highest by CLOB `midpoint` **and** Gamma Yes %; then place limit buy at refreshed `ORDER_PRICE_SOURCE`. The shipped live stack is **Tier-1**: `skip_bottom7_tz + oi>=OPEN_INTEREST_MIN + buy>=0.45`. The spread / yes-gap / buy-band guards are **disabled by default** (`0` or an empty band) and can be re-enabled per environment. Skip the city when the two leaders disagree.
+**Default (`highest_yes`):** require the same market to be highest by CLOB `midpoint` **and** Gamma Yes %; then place limit buy at refreshed `ORDER_PRICE_SOURCE`. The shipped live stack is `skip_bottom7_tz_surviving + spread<0.05 + buy>=0.45` (`SPREAD_MAX=0.05`, `YES_PRICE_MIN=0.45`; the timezone skip ranks on the surviving pool). `OPEN_INTEREST_MIN=0` disables the open-interest floor. The yes-gap / buy-band guards are **disabled by default** (`0` or an empty band) and can be re-enabled per environment. Skip the city when the two leaders disagree.
 
-**Flow:** city-timezone win-summary skip (bottom `CITY_SKIP_BOTTOM_N`) → refresh all markets (Gamma + CLOB) → open-order filter → select only if CLOB mid + Gamma agree on top market → drop if selection price < `YES_PRICE_MIN` → drop if event open interest < `OPEN_INTEREST_MIN` (missing OI is skipped) → drop if spread ≥ `SPREAD_MAX` *(disabled by default)* → drop if yes_gap ≤ `YES_GAP_MIN` *(disabled)* → drop buy-band high yes-gap / low early-local-time *(disabled)* → attach forecasts → if OM∩WU Δ vs bought is +1°C (or +1/+2°F) add `FORECAST_AGREE_EXTRA_SHARES` → position check (only survivors) → refresh selected market → re-check price/open-interest/spread/gap/band guards → place order at `ORDER_PRICE_SOURCE`.
+**Flow:** city-timezone win-summary skip (bottom `CITY_SKIP_BOTTOM_N`, ranked on the surviving pool) → refresh all markets (Gamma + CLOB) → open-order filter → select only if CLOB mid + Gamma agree on top market → drop if selection price < `YES_PRICE_MIN` → drop if event open interest < `OPEN_INTEREST_MIN` *(disabled by default)* → drop if spread ≥ `SPREAD_MAX` → drop if yes_gap ≤ `YES_GAP_MIN` *(disabled)* → drop buy-band high yes-gap / low early-local-time *(disabled)* → attach forecasts → if OM∩WU Δ vs bought is +1°C (or +1/+2°F) add `FORECAST_AGREE_EXTRA_SHARES` → position check (only survivors) → refresh selected market → re-check price/open-interest/spread/gap/band guards → place order at `ORDER_PRICE_SOURCE`.
 
 City timezone groups (same as strategy insight **By city timezone**) are ranked by **win summary %** on current `trade_history.json` (opens and shares &lt; 1 excluded). Ranking uses **surviving** trades that match the full live stack (`YES_PRICE_MIN` / `YES_PRICE_MAX` / `OPEN_INTEREST_MIN` / `SPREAD_MAX` / `YES_GAP_MIN` / buy-band rules) when those fields exist — not a hard-coded city list. Timezones with win-summary denom ≤ computed `min_count` are ineligible for the skip list: `min_count` starts at `CITY_SKIP_MIN_COUNT` (default 3) and is the minimum denom among zones that already meet that floor (so sparse 1–2 trade zones, and the floor-tier itself, are never skipped). Markets whose city falls in the bottom `CITY_SKIP_BOTTOM_N` **eligible** timezone groups are skipped. The denylist is rewritten at least daily to `data/analysis/timezone_skip_denylist.json` (also on sync/enrich). The dashboard **By city timezone (surviving pool)** table uses the same filter logic in JS.
 
@@ -169,9 +169,9 @@ Selection snapshots in `data/selections/` include `order_price`, `order_status`,
 | `SHARE_COUNT` | `10` | Shares per buy (min 5 on weather markets) |
 | `FORECAST_AGREE_EXTRA_SHARES` | `0` | Extra shares when OM∩WU forecast Δ vs bought is +1°C (or +1/+2°F). `0` disables |
 | `YES_PRICE_MAX` | `0.70` | Max live selection price for highest_yes (checked after price refresh) |
-| `YES_PRICE_MIN` | `0.45` | Min live selection price for the shipped profit stack (Tier-1) |
-| `OPEN_INTEREST_MIN` | `10000` | Min event open interest (Gamma `openInterest`); skip market if OI &lt; this value or OI is unknown (`0` disables) |
-| `SPREAD_MAX` | `0` | Max bid–ask spread; skip market if spread ≥ this value (`0` disables — off in Tier-1) |
+| `YES_PRICE_MIN` | `0.45` | Min live selection price for the shipped profit stack |
+| `OPEN_INTEREST_MIN` | `0` | Min event open interest (Gamma `openInterest`); skip market if OI &lt; this value or OI is unknown (`0` disables) |
+| `SPREAD_MAX` | `0.05` | Max bid–ask spread; skip market if spread ≥ this value (`0` disables) |
 | `YES_GAP_MIN` | `0` | Min top−runner-up Yes gap; skip if gap ≤ this value (`0` disables — off in Tier-1) |
 | `BUY_BAND_HIGH_MIN` / `BUY_BAND_HIGH_MAX` | `0.60` / `0.70` | Buy-price band `[min, max)` for stricter yes-gap rule |
 | `BUY_BAND_HIGH_YES_GAP_MIN` | `0` | In high buy band, skip if yes gap ≤ this (`0` disables band rule — off in Tier-1) |
@@ -241,7 +241,7 @@ Output: `data/analysis/trade_history.json` with per-trade rows (date, city, temp
 
 History dashboard sections:
 - **Strategy insights** — win summary by city, spread, edge, OI, timezone, …
-- **Filter sweep (≥60% OOS)** — candidate stacks with train/OOS win summary, P&L, n; recommended = loosest stack that clears ≥60% OOS. The **live stack** row mirrors what actually trades (`skip_bottom7_tz_surviving + oi_live + buy_live` for Tier-1)
+- **Filter sweep (≥60% OOS)** — candidate stacks with train/OOS win summary, P&L, n; recommended = loosest stack that clears ≥60% OOS. The **live stack** row mirrors what actually trades (`skip_bottom7_tz_surviving + spread_live + buy_live`, plus `oi_live` when `OPEN_INTEREST_MIN > 0`)
 - **Skipped / not-bought** — `skipped_bought` reasons from `markets_yes_*` with would-have-won when resolution is known
 
 **Simulator:** https://bestwade22.github.io/polymarket-trader/web/simulator.html

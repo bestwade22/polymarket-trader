@@ -30,10 +30,10 @@ Parameters:
     Default: '0.45'
   OpenInterestMin:
     Type: String
-    Default: '10000'
+    Default: '0'
   SpreadMax:
     Type: String
-    Default: '0'
+    Default: '0.05'
   YesGapMin:
     Type: String
     Default: '0'
