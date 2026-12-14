@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "refreshed_at": "2026-12-14T11:01:22.559436+00:00",
+  "refreshed_at": "2026-12-14T12:01:10.512503+00:00",
   "bottom_n": 7,
   "min_count": 3,
   "min_count_floor": 3,
@@ -24,10 +24,10 @@
     "Argentina (UTC-3)",
     "South Africa (UTC+2)",
     "NZ (UTC+12/+13)",
+    "India (UTC+5:30)",
     "Eastern EU (UTC+2/+3)",
     "Japan (UTC+9)",
-    "UK (UTC+0/+1)",
-    "Korea (UTC+9)"
+    "UK (UTC+0/+1)"
   ],
   "detail": {
     "Argentina (UTC-3)": {
@@ -42,6 +42,10 @@
       "win_plus_sold_win_pct": 16.7,
       "win_summary_denom": 6
     },
+    "India (UTC+5:30)": {
+      "win_plus_sold_win_pct": 25.0,
+      "win_summary_denom": 4
+    },
     "Eastern EU (UTC+2/+3)": {
       "win_plus_sold_win_pct": 28.6,
       "win_summary_denom": 7
@@ -53,10 +57,6 @@
     "UK (UTC+0/+1)": {
       "win_plus_sold_win_pct": 35.7,
       "win_summary_denom": 28
-    },
-    "Korea (UTC+9)": {
-      "win_plus_sold_win_pct": 41.7,
-      "win_summary_denom": 12
     }
   }
 }
