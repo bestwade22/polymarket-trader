@@ -1,0 +1,66 @@
+{
+  "run_at": "2026-12-15T10:16:02.001048+00:00",
+  "strategy": "highest_yes",
+  "selections": [
+    {
+      "event_id": "1553160",
+      "city": "Karachi",
+      "market_id": "7788094",
+      "groupItemTitle": "27\u00b0C",
+      "yes_price": 0.64,
+      "yes_token_id": "1315381606272637133659167915022677068106662547334225166445585746212732012032",
+      "buy_price": 0.98,
+      "share_count": 10,
+      "neg_risk": true,
+      "tick_size": "0.01",
+      "order_min_size": 5,
+      "strategy": "highest_yes",
+      "forecast_temp_f": 82,
+      "forecast_temp_c": 28,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 82,
+      "forecast_wu_temp_c": 28,
+      "on_edge": true,
+      "position_id": "1315381606272637133659167915022677068106662547334225166445585746212732012032",
+      "market_version": "v2",
+      "order_price": 0.64,
+      "selection_price": 0.64,
+      "gamma_yes_price": 0.555,
+      "best_bid": 0.3,
+      "best_ask": 0.98,
+      "spread": 0.68,
+      "clob_buy_price": 0.98,
+      "last_trade_price": 0.94,
+      "midpoint": 0.64,
+      "outcomePrices": [
+        0.555,
+        0.445
+      ],
+      "competitive": 0.2492460307569602,
+      "event_slug": "highest-temperature-in-karachi-on-december-15-2026",
+      "open_interest": 11166.270712999998,
+      "runner_up_yes": 0.15,
+      "runner_up_temp": "28\u00b0C",
+      "yes_gap": 0.405,
+      "top_yes": 0.555,
+      "order_status": "live",
+      "order_id": "0xcdeba978c2599b200045345725ed582b0ae745add3cf9c461b5307768635c994",
+      "dry_run": false,
+      "order_type": "GTD",
+      "expires_at": "2026-12-15T10:41:00+00:00"
+    }
+  ],
+  "skipped_bought": [
+    {
+      "event_id": "1553129",
+      "city": "Lucknow",
+      "timezone": "India (UTC+5:30)",
+      "reason": "low_win_summary_timezone",
+      "forecast_temp_f": 70,
+      "forecast_temp_c": 21,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 70,
+      "forecast_wu_temp_c": 21
+    }
+  ]
+}
