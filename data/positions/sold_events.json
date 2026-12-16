@@ -19638,5 +19638,21 @@
     "floor_price": 0.98,
     "current_mid": 0.9995,
     "reason": "tier3"
+  },
+  {
+    "market_id": "0x0210f51ac1ced1305924703e012246eccb000b00000000000000000000000500",
+    "token_id": "934586899426915890336013588272830745090553454993286267882778693689015272704",
+    "order_id": "0xa7909c7e904b15ee1b9decbe73b77dd252c30ec6f11cc227e8cf30da4276878c",
+    "sold_at": "2026-12-16T07:00:25.307183+00:00",
+    "action": "sell_order_placed",
+    "strategy": "sell_win",
+    "event_slug": "highest-temperature-in-hong-kong-on-december-16-2026",
+    "price": 0.94,
+    "size": 10.0,
+    "avg_buy_price": 0.543,
+    "tier": "tier1",
+    "floor_price": 0.94,
+    "current_mid": 0.407,
+    "reason": "tier1"
   }
 ]
