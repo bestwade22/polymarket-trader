@@ -19670,5 +19670,21 @@
     "floor_price": 0.94,
     "current_mid": 0.53,
     "reason": "tier1"
+  },
+  {
+    "market_id": "0x02b935838ee48b3da5a6a73f4cb3dc0c3f000b00000000000000000000000500",
+    "token_id": "1231861743508290102389643058953438195076445692080418694246237133954432894208",
+    "order_id": "0xd8153f2160ead538db6c0e350afe5c5c2a323a7dd45e9b94e792da9b102ecf99",
+    "sold_at": "2026-12-16T21:00:24.551667+00:00",
+    "action": "sell_order_placed",
+    "strategy": "sell_win",
+    "event_slug": "highest-temperature-in-miami-on-december-16-2026",
+    "price": 0.96,
+    "size": 10.0,
+    "avg_buy_price": 0.56,
+    "tier": "tier2",
+    "floor_price": 0.96,
+    "current_mid": 0.43,
+    "reason": "tier2"
   }
 ]
