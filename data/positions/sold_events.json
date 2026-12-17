@@ -19718,5 +19718,21 @@
     "floor_price": 0.94,
     "current_mid": 0.96,
     "reason": "tier1"
+  },
+  {
+    "market_id": "0x0248eb1c223f9f777a17a9b6a31d970e98000b00000000000000000000000600",
+    "token_id": "1033461354707369777811201947541468346409714783903357480442321736523933812224",
+    "order_id": "0xe37a3141ecbb70706e3e97d45255284e3d5f5f38ca3d4c18ccb69be9c10c27c7",
+    "sold_at": "2026-12-17T23:00:25.936385+00:00",
+    "action": "sell_order_placed",
+    "strategy": "sell_win",
+    "event_slug": "highest-temperature-in-san-francisco-on-december-17-2026",
+    "price": 0.94,
+    "size": 10.0,
+    "avg_buy_price": 0.69,
+    "tier": "tier1",
+    "floor_price": 0.94,
+    "current_mid": 0.67,
+    "reason": "tier1"
   }
 ]
