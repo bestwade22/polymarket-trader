@@ -1,0 +1,57 @@
+{
+  "run_at": "2026-12-17T23:46:19.737928+00:00",
+  "strategy": "highest_yes",
+  "selections": [],
+  "skipped_bought": [
+    {
+      "event_id": "1565061",
+      "city": "Seattle",
+      "market_id": "7832578",
+      "group_item_title": "48-49\u00b0F",
+      "event_slug": "highest-temperature-in-seattle-on-december-17-2026",
+      "reason": "yes_price_max",
+      "selection_price": 0.825,
+      "yes_price_max": 0.7,
+      "forecast_temp_f": 50,
+      "forecast_temp_c": 10,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 48,
+      "forecast_wu_temp_c": 9,
+      "forecast_delta_c": 1.11
+    },
+    {
+      "event_id": "1565063",
+      "city": "Los Angeles",
+      "market_id": "7832600",
+      "group_item_title": "74-75\u00b0F",
+      "event_slug": "highest-temperature-in-los-angeles-on-december-17-2026",
+      "reason": "yes_price_max",
+      "selection_price": 0.998,
+      "yes_price_max": 0.7,
+      "forecast_temp_f": 77,
+      "forecast_temp_c": 25,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 75,
+      "forecast_wu_temp_c": 24,
+      "forecast_delta_c": 1.67
+    },
+    {
+      "event_id": "1565064",
+      "city": "San Francisco",
+      "market_id": "7832613",
+      "group_item_title": "60-61\u00b0F",
+      "reason": "has_full_position_other_market",
+      "held_shares": 10.0,
+      "held_market_id": "7832612",
+      "held_group_item_title": "58-59\u00b0F",
+      "target_share_count": 10,
+      "selection_price": 0.545,
+      "forecast_temp_f": 61,
+      "forecast_temp_c": 16,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 61,
+      "forecast_wu_temp_c": 16,
+      "forecast_delta_c": 0.44
+    }
+  ]
+}
