@@ -1,0 +1,35 @@
+{
+  "run_at": "2026-12-17T17:15:53.145723+00:00",
+  "strategy": "highest_yes",
+  "selections": [],
+  "skipped_bought": [
+    {
+      "event_id": "1565059",
+      "city": "Buenos Aires",
+      "timezone": "Argentina (UTC-3)",
+      "reason": "low_win_summary_timezone",
+      "forecast_temp_f": 91,
+      "forecast_temp_c": 33,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 88,
+      "forecast_wu_temp_c": 31
+    },
+    {
+      "event_id": "1565058",
+      "city": "Sao Paulo",
+      "market_id": "7832545",
+      "group_item_title": "23\u00b0C",
+      "event_slug": "highest-temperature-in-sao-paulo-on-december-17-2026",
+      "reason": "open_interest_min",
+      "open_interest": 4855.03909,
+      "open_interest_min": 10000.0,
+      "selection_price": 0.63,
+      "forecast_temp_f": 75,
+      "forecast_temp_c": 24,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 75,
+      "forecast_wu_temp_c": 24,
+      "forecast_delta_c": 1.0
+    }
+  ]
+}
