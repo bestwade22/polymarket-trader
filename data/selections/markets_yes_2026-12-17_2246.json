@@ -1,0 +1,72 @@
+{
+  "run_at": "2026-12-17T22:46:18.148608+00:00",
+  "strategy": "highest_yes",
+  "selections": [],
+  "skipped_bought": [
+    {
+      "event_id": "1565062",
+      "city": "Denver",
+      "market_id": "7832589",
+      "group_item_title": "50-51\u00b0F",
+      "event_slug": "highest-temperature-in-denver-on-december-17-2026",
+      "reason": "yes_price_max",
+      "selection_price": 0.994,
+      "yes_price_max": 0.7,
+      "forecast_temp_f": 54,
+      "forecast_temp_c": 12,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 50,
+      "forecast_wu_temp_c": 10,
+      "forecast_delta_c": 2.0
+    },
+    {
+      "event_id": "1565063",
+      "city": "Los Angeles",
+      "market_id": "7832600",
+      "group_item_title": "74-75\u00b0F",
+      "event_slug": "highest-temperature-in-los-angeles-on-december-17-2026",
+      "reason": "yes_price_max",
+      "selection_price": 0.995,
+      "yes_price_max": 0.7,
+      "forecast_temp_f": 77,
+      "forecast_temp_c": 25,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 75,
+      "forecast_wu_temp_c": 24,
+      "forecast_delta_c": 1.67
+    },
+    {
+      "event_id": "1565064",
+      "city": "San Francisco",
+      "market_id": "7832612",
+      "group_item_title": "58-59\u00b0F",
+      "event_slug": "highest-temperature-in-san-francisco-on-december-17-2026",
+      "reason": "yes_price_max",
+      "selection_price": 0.855,
+      "yes_price_max": 0.7,
+      "forecast_temp_f": 60,
+      "forecast_temp_c": 16,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 61,
+      "forecast_wu_temp_c": 16,
+      "forecast_delta_c": 1.56
+    },
+    {
+      "event_id": "1565061",
+      "city": "Seattle",
+      "market_id": "7832578",
+      "group_item_title": "48-49\u00b0F",
+      "event_slug": "highest-temperature-in-seattle-on-december-17-2026",
+      "reason": "open_interest_min",
+      "open_interest": 4902.186114,
+      "open_interest_min": 10000.0,
+      "selection_price": 0.595,
+      "forecast_temp_f": 50,
+      "forecast_temp_c": 10,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 48,
+      "forecast_wu_temp_c": 9,
+      "forecast_delta_c": 1.11
+    }
+  ]
+}
