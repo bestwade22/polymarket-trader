@@ -19734,5 +19734,21 @@
     "floor_price": 0.94,
     "current_mid": 0.67,
     "reason": "tier1"
+  },
+  {
+    "market_id": "0x02ab936a8ebcc649370d0091c5362ebdd8000b00000000000000000000000400",
+    "token_id": "1207773974742964192390211936843216481193176927028973021111736005778355520512",
+    "order_id": "0x3491c792a98cce6ad0a27e9eb0d91307e794e9fc901a0bc4a626f5331423d743",
+    "sold_at": "2026-12-18T07:00:25.062077+00:00",
+    "action": "sell_order_placed",
+    "strategy": "sell_win",
+    "event_slug": "highest-temperature-in-shanghai-on-december-18-2026",
+    "price": 0.94,
+    "size": 10.0,
+    "avg_buy_price": 0.69,
+    "tier": "tier1",
+    "floor_price": 0.94,
+    "current_mid": 0.45,
+    "reason": "tier1"
   }
 ]
