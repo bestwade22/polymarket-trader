@@ -19766,5 +19766,21 @@
     "floor_price": 0.94,
     "current_mid": 0.93,
     "reason": "tier1"
+  },
+  {
+    "market_id": "0x026e7d1e8e3a7803ffadbd198081eaa628000b00000000000000000000000800",
+    "token_id": "1099842416362301978675551178998895439475338775715038289853730060419203074048",
+    "order_id": "0xe7163f5a0df79ed5182dbc63d411a95641d4946fd7d540fdda69aef626f907ae",
+    "sold_at": "2026-12-19T07:00:25.649863+00:00",
+    "action": "sell_order_placed",
+    "strategy": "sell_win",
+    "event_slug": "highest-temperature-in-chengdu-on-december-19-2026",
+    "price": 0.94,
+    "size": 10.0,
+    "avg_buy_price": 0.505,
+    "tier": "tier1",
+    "floor_price": 0.94,
+    "current_mid": 0.4705,
+    "reason": "tier1"
   }
 ]
