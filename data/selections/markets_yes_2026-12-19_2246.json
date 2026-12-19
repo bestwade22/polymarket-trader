@@ -1,0 +1,72 @@
+{
+  "run_at": "2026-12-19T22:46:15.752395+00:00",
+  "strategy": "highest_yes",
+  "selections": [],
+  "skipped_bought": [
+    {
+      "event_id": "1576350",
+      "city": "Seattle",
+      "market_id": "7878311",
+      "group_item_title": "44\u00b0F to 45\u00b0F",
+      "event_slug": "highest-temperature-in-seattle-on-december-19-2026",
+      "reason": "yes_price_max",
+      "selection_price": 0.9725,
+      "yes_price_max": 0.7,
+      "forecast_temp_f": 46,
+      "forecast_temp_c": 8,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 41,
+      "forecast_wu_temp_c": 5,
+      "forecast_delta_c": 0.78
+    },
+    {
+      "event_id": "1576351",
+      "city": "Denver",
+      "market_id": "7878323",
+      "group_item_title": "62\u00b0F to 63\u00b0F",
+      "event_slug": "highest-temperature-in-denver-on-december-19-2026",
+      "reason": "yes_price_max",
+      "selection_price": 0.9975,
+      "yes_price_max": 0.7,
+      "forecast_temp_f": 63,
+      "forecast_temp_c": 17,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 64,
+      "forecast_wu_temp_c": 18,
+      "forecast_delta_c": -0.22
+    },
+    {
+      "event_id": "1576352",
+      "city": "Los Angeles",
+      "market_id": "7878333",
+      "group_item_title": "76\u00b0F to 77\u00b0F",
+      "event_slug": "highest-temperature-in-los-angeles-on-december-19-2026",
+      "reason": "yes_price_max",
+      "selection_price": 0.989,
+      "yes_price_max": 0.7,
+      "forecast_temp_f": 77,
+      "forecast_temp_c": 25,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 73,
+      "forecast_wu_temp_c": 23,
+      "forecast_delta_c": 0.0
+    },
+    {
+      "event_id": "1576353",
+      "city": "San Francisco",
+      "market_id": "7878343",
+      "group_item_title": "58\u00b0F to 59\u00b0F",
+      "event_slug": "highest-temperature-in-san-francisco-on-december-19-2026",
+      "reason": "open_interest_min",
+      "open_interest": 6041.243734000001,
+      "open_interest_min": 10000.0,
+      "selection_price": 0.66,
+      "forecast_temp_f": 62,
+      "forecast_temp_c": 17,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 61,
+      "forecast_wu_temp_c": 16,
+      "forecast_delta_c": 2.0
+    }
+  ]
+}
