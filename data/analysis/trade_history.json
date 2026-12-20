@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-20T03:00:40.168591+00:00",
+  "synced_at": "2026-12-20T04:00:40.339341+00:00",
   "wallet": "0xe8dccecc574ae33cbbdb946d0fc9cfa86cabd8a4",
   "records": [
     {
@@ -66849,60 +66849,38 @@
       }
     },
     "city_forecast_bias": {
-      "Tokyo": {
+      "Buenos Aires": {
         "bias_since": "2026-08-04",
         "om_bias_n": 1,
-        "om_bias_mean": 0.0,
-        "om_bias_median": 0.0,
-        "om_corr": -0.0,
-        "wu_bias_n": 1,
-        "wu_bias_mean": -2.0,
-        "wu_bias_median": -2.0,
-        "wu_corr": 2.0
-      },
-      "Shenzhen": {
-        "bias_since": "2026-08-04",
-        "om_bias_n": 3,
         "om_bias_mean": 1.0,
         "om_bias_median": 1.0,
         "om_corr": -1.0,
-        "wu_bias_n": 3,
-        "wu_bias_mean": 0.67,
-        "wu_bias_median": 1.0,
-        "wu_corr": -0.67
-      },
-      "Madrid": {
-        "bias_since": "2026-08-04",
-        "om_bias_n": 33,
-        "om_bias_mean": -0.03,
-        "om_bias_median": 0.0,
-        "om_corr": 0.03,
-        "wu_bias_n": 29,
-        "wu_bias_mean": -0.14,
+        "wu_bias_n": 1,
+        "wu_bias_mean": 0.0,
         "wu_bias_median": 0.0,
-        "wu_corr": 0.14
+        "wu_corr": -0.0
       },
-      "Los Angeles": {
+      "Chengdu": {
         "bias_since": "2026-08-04",
-        "om_bias_n": 1,
-        "om_bias_mean": 1.61,
-        "om_bias_median": 1.61,
-        "om_corr": -1.61,
-        "wu_bias_n": 1,
-        "wu_bias_mean": -1.39,
-        "wu_bias_median": -1.39,
-        "wu_corr": 1.39
+        "om_bias_n": 6,
+        "om_bias_mean": -0.33,
+        "om_bias_median": 0.0,
+        "om_corr": 0.33,
+        "wu_bias_n": 6,
+        "wu_bias_mean": 0.17,
+        "wu_bias_median": 0.0,
+        "wu_corr": -0.17
       },
-      "Lucknow": {
+      "Paris": {
         "bias_since": "2026-08-04",
-        "om_bias_n": 1,
-        "om_bias_mean": 2.0,
-        "om_bias_median": 2.0,
-        "om_corr": -2.0,
-        "wu_bias_n": 1,
-        "wu_bias_mean": 2.0,
-        "wu_bias_median": 2.0,
-        "wu_corr": -2.0
+        "om_bias_n": 32,
+        "om_bias_mean": 0.09,
+        "om_bias_median": 0.0,
+        "om_corr": -0.09,
+        "wu_bias_n": 30,
+        "wu_bias_mean": -0.17,
+        "wu_bias_median": 0.0,
+        "wu_corr": 0.17
       },
       "Ankara": {
         "bias_since": "2026-08-04",
@@ -66915,16 +66893,126 @@
         "wu_bias_median": -1.0,
         "wu_corr": 0.86
       },
-      "Kuala Lumpur": {
+      "Los Angeles": {
         "bias_since": "2026-08-04",
         "om_bias_n": 1,
-        "om_bias_mean": -2.0,
-        "om_bias_median": -2.0,
-        "om_corr": 2.0,
+        "om_bias_mean": 1.61,
+        "om_bias_median": 1.61,
+        "om_corr": -1.61,
         "wu_bias_n": 1,
-        "wu_bias_mean": -2.0,
-        "wu_bias_median": -2.0,
-        "wu_corr": 2.0
+        "wu_bias_mean": -1.39,
+        "wu_bias_median": -1.39,
+        "wu_corr": 1.39
+      },
+      "Chicago": {
+        "bias_since": "2026-08-04",
+        "om_bias_n": 10,
+        "om_bias_mean": 0.12,
+        "om_bias_median": 0.06,
+        "om_corr": -0.12,
+        "wu_bias_n": 8,
+        "wu_bias_mean": -0.18,
+        "wu_bias_median": -0.06,
+        "wu_corr": 0.18
+      },
+      "Milan": {
+        "bias_since": "2026-08-04",
+        "om_bias_n": 28,
+        "om_bias_mean": 0.46,
+        "om_bias_median": 0.0,
+        "om_corr": -0.46,
+        "wu_bias_n": 24,
+        "wu_bias_mean": 0.17,
+        "wu_bias_median": 1.0,
+        "wu_corr": -0.17
+      },
+      "Shenzhen": {
+        "bias_since": "2026-08-04",
+        "om_bias_n": 3,
+        "om_bias_mean": 1.0,
+        "om_bias_median": 1.0,
+        "om_corr": -1.0,
+        "wu_bias_n": 3,
+        "wu_bias_mean": 0.67,
+        "wu_bias_median": 1.0,
+        "wu_corr": -0.67
+      },
+      "Nyc": {
+        "bias_since": "2026-08-04",
+        "om_bias_n": 17,
+        "om_bias_mean": -0.32,
+        "om_bias_median": -0.28,
+        "om_corr": 0.32,
+        "wu_bias_n": 16,
+        "wu_bias_mean": -0.84,
+        "wu_bias_median": -0.83,
+        "wu_corr": 0.84
+      },
+      "Wellington": {
+        "bias_since": "2026-08-04",
+        "om_bias_n": 2,
+        "om_bias_mean": 0.5,
+        "om_bias_median": 0.5,
+        "om_corr": -0.5,
+        "wu_bias_n": 2,
+        "wu_bias_mean": 3.0,
+        "wu_bias_median": 3.0,
+        "wu_corr": -3.0
+      },
+      "Warsaw": {
+        "bias_since": "2026-08-04",
+        "om_bias_n": 6,
+        "om_bias_mean": 0.17,
+        "om_bias_median": 0.0,
+        "om_corr": -0.17,
+        "wu_bias_n": 5,
+        "wu_bias_mean": 0.2,
+        "wu_bias_median": 0.0,
+        "wu_corr": -0.2
+      },
+      "Helsinki": {
+        "bias_since": "2026-08-04",
+        "om_bias_n": 6,
+        "om_bias_mean": 0.17,
+        "om_bias_median": 0.5,
+        "om_corr": -0.17,
+        "wu_bias_n": 6,
+        "wu_bias_mean": 0.0,
+        "wu_bias_median": 0.0,
+        "wu_corr": -0.0
+      },
+      "Atlanta": {
+        "bias_since": "2026-08-04",
+        "om_bias_n": 24,
+        "om_bias_mean": 0.49,
+        "om_bias_median": 0.61,
+        "om_corr": -0.49,
+        "wu_bias_n": 23,
+        "wu_bias_mean": 0.88,
+        "wu_bias_median": 0.72,
+        "wu_corr": -0.88
+      },
+      "Mexico City": {
+        "bias_since": "2026-08-04",
+        "om_bias_n": 7,
+        "om_bias_mean": 0.14,
+        "om_bias_median": 0.0,
+        "om_corr": -0.14,
+        "wu_bias_n": 5,
+        "wu_bias_mean": -0.2,
+        "wu_bias_median": -1.0,
+        "wu_corr": 0.2
+      },
+      "Amsterdam": {
+        "bias_since": "2026-08-04",
+        "om_bias_n": 12,
+        "om_bias_mean": 0.08,
+        "om_bias_median": 0.0,
+        "om_corr": -0.08,
+        "wu_bias_n": 10,
+        "wu_bias_mean": 0.0,
+        "wu_bias_median": 0.0,
+        "wu_corr": -0.0
       },
       "Wuhan": {
         "bias_since": "2026-08-04",
@@ -66937,71 +67025,38 @@
         "wu_bias_median": -1.0,
         "wu_corr": 1.0
       },
-      "London": {
+      "Toronto": {
         "bias_since": "2026-08-04",
-        "om_bias_n": 7,
+        "om_bias_n": 14,
         "om_bias_mean": 0.71,
         "om_bias_median": 1.0,
         "om_corr": -0.71,
-        "wu_bias_n": 6,
-        "wu_bias_mean": 0.67,
-        "wu_bias_median": 1.0,
-        "wu_corr": -0.67
+        "wu_bias_n": 12,
+        "wu_bias_mean": 0.5,
+        "wu_bias_median": 0.5,
+        "wu_corr": -0.5
       },
-      "Munich": {
+      "Seattle": {
         "bias_since": "2026-08-04",
-        "om_bias_n": 20,
-        "om_bias_mean": -0.35,
-        "om_bias_median": 0.0,
-        "om_corr": 0.35,
-        "wu_bias_n": 17,
-        "wu_bias_mean": -0.35,
-        "wu_bias_median": 0.0,
-        "wu_corr": 0.35
+        "om_bias_n": 22,
+        "om_bias_mean": 0.11,
+        "om_bias_median": 0.17,
+        "om_corr": -0.11,
+        "wu_bias_n": 20,
+        "wu_bias_mean": 0.49,
+        "wu_bias_median": 0.55,
+        "wu_corr": -0.49
       },
-      "Beijing": {
+      "Lucknow": {
         "bias_since": "2026-08-04",
-        "om_bias_n": 2,
-        "om_bias_mean": 0.0,
-        "om_bias_median": 0.0,
-        "om_corr": -0.0,
-        "wu_bias_n": 2,
-        "wu_bias_mean": 0.0,
-        "wu_bias_median": 0.0,
-        "wu_corr": -0.0
-      },
-      "San Francisco": {
-        "bias_since": "2026-08-04",
-        "om_bias_n": 8,
-        "om_bias_mean": 0.46,
-        "om_bias_median": -0.23,
-        "om_corr": -0.46,
-        "wu_bias_n": 7,
-        "wu_bias_mean": 0.71,
-        "wu_bias_median": 0.72,
-        "wu_corr": -0.71
-      },
-      "Chongqing": {
-        "bias_since": "2026-08-04",
-        "om_bias_n": 4,
-        "om_bias_mean": 0.25,
-        "om_bias_median": 0.0,
-        "om_corr": -0.25,
-        "wu_bias_n": 4,
-        "wu_bias_mean": 0.0,
-        "wu_bias_median": 0.0,
-        "wu_corr": -0.0
-      },
-      "Wellington": {
-        "bias_since": "2026-08-04",
-        "om_bias_n": 2,
-        "om_bias_mean": 0.5,
-        "om_bias_median": 0.5,
-        "om_corr": -0.5,
-        "wu_bias_n": 2,
-        "wu_bias_mean": 3.0,
-        "wu_bias_median": 3.0,
-        "wu_corr": -3.0
+        "om_bias_n": 1,
+        "om_bias_mean": 2.0,
+        "om_bias_median": 2.0,
+        "om_corr": -2.0,
+        "wu_bias_n": 1,
+        "wu_bias_mean": 2.0,
+        "wu_bias_median": 2.0,
+        "wu_corr": -2.0
       },
       "Austin": {
         "bias_since": "2026-08-04",
@@ -67025,71 +67080,27 @@
         "wu_bias_median": 0.28,
         "wu_corr": -0.1
       },
-      "Mexico City": {
-        "bias_since": "2026-08-04",
-        "om_bias_n": 7,
-        "om_bias_mean": 0.14,
-        "om_bias_median": 0.0,
-        "om_corr": -0.14,
-        "wu_bias_n": 5,
-        "wu_bias_mean": -0.2,
-        "wu_bias_median": -1.0,
-        "wu_corr": 0.2
-      },
-      "Guangzhou": {
+      "Istanbul": {
         "bias_since": "2026-08-04",
         "om_bias_n": 3,
-        "om_bias_mean": 0.33,
-        "om_bias_median": 0.0,
-        "om_corr": -0.33,
-        "wu_bias_n": 3,
-        "wu_bias_mean": -0.33,
-        "wu_bias_median": 0.0,
-        "wu_corr": 0.33
-      },
-      "Shanghai": {
-        "bias_since": "2026-08-04",
-        "om_bias_n": 1,
-        "om_bias_mean": -1.0,
-        "om_bias_median": -1.0,
-        "om_corr": 1.0,
-        "wu_bias_n": 1,
-        "wu_bias_mean": 0.0,
-        "wu_bias_median": 0.0,
-        "wu_corr": -0.0
-      },
-      "Tel Aviv": {
-        "bias_since": "2026-08-04",
-        "om_bias_n": 1,
-        "om_bias_mean": 0.0,
-        "om_bias_median": 0.0,
-        "om_corr": -0.0,
+        "om_bias_mean": 1.0,
+        "om_bias_median": 1.0,
+        "om_corr": -1.0,
         "wu_bias_n": 0,
         "wu_bias_mean": null,
         "wu_bias_median": null,
         "wu_corr": null
       },
-      "Helsinki": {
+      "Madrid": {
         "bias_since": "2026-08-04",
-        "om_bias_n": 6,
-        "om_bias_mean": 0.17,
-        "om_bias_median": 0.5,
-        "om_corr": -0.17,
-        "wu_bias_n": 6,
-        "wu_bias_mean": 0.0,
+        "om_bias_n": 33,
+        "om_bias_mean": -0.03,
+        "om_bias_median": 0.0,
+        "om_corr": 0.03,
+        "wu_bias_n": 29,
+        "wu_bias_mean": -0.14,
         "wu_bias_median": 0.0,
-        "wu_corr": -0.0
-      },
-      "Miami": {
-        "bias_since": "2026-08-04",
-        "om_bias_n": 6,
-        "om_bias_mean": 0.46,
-        "om_bias_median": 0.55,
-        "om_corr": -0.46,
-        "wu_bias_n": 5,
-        "wu_bias_mean": -0.57,
-        "wu_bias_median": -1.06,
-        "wu_corr": 0.57
+        "wu_corr": 0.14
       },
       "Cape Town": {
         "bias_since": "2026-08-04",
@@ -67101,61 +67112,6 @@
         "wu_bias_mean": -1.0,
         "wu_bias_median": -1.0,
         "wu_corr": 1.0
-      },
-      "Taipei": {
-        "bias_since": "2026-08-04",
-        "om_bias_n": 1,
-        "om_bias_mean": 0.0,
-        "om_bias_median": 0.0,
-        "om_corr": -0.0,
-        "wu_bias_n": 1,
-        "wu_bias_mean": 0.0,
-        "wu_bias_median": 0.0,
-        "wu_corr": -0.0
-      },
-      "Chicago": {
-        "bias_since": "2026-08-04",
-        "om_bias_n": 10,
-        "om_bias_mean": 0.12,
-        "om_bias_median": 0.06,
-        "om_corr": -0.12,
-        "wu_bias_n": 8,
-        "wu_bias_mean": -0.18,
-        "wu_bias_median": -0.06,
-        "wu_corr": 0.18
-      },
-      "Busan": {
-        "bias_since": "2026-08-04",
-        "om_bias_n": 1,
-        "om_bias_mean": 1.0,
-        "om_bias_median": 1.0,
-        "om_corr": -1.0,
-        "wu_bias_n": 1,
-        "wu_bias_mean": 1.0,
-        "wu_bias_median": 1.0,
-        "wu_corr": -1.0
-      },
-      "Paris": {
-        "bias_since": "2026-08-04",
-        "om_bias_n": 32,
-        "om_bias_mean": 0.09,
-        "om_bias_median": 0.0,
-        "om_corr": -0.09,
-        "wu_bias_n": 30,
-        "wu_bias_mean": -0.17,
-        "wu_bias_median": 0.0,
-        "wu_corr": 0.17
-      },
-      "Amsterdam": {
-        "bias_since": "2026-08-04",
-        "om_bias_n": 12,
-        "om_bias_mean": 0.08,
-        "om_bias_median": 0.0,
-        "om_corr": -0.08,
-        "wu_bias_n": 10,
-        "wu_bias_mean": 0.0,
-        "wu_bias_median": 0.0,
-        "wu_corr": -0.0
       },
       "Singapore": {
         "bias_since": "2026-08-04",
@@ -67179,27 +67135,38 @@
         "wu_bias_median": 0.0,
         "wu_corr": -0.0
       },
-      "Warsaw": {
+      "Tel Aviv": {
         "bias_since": "2026-08-04",
-        "om_bias_n": 6,
-        "om_bias_mean": 0.17,
+        "om_bias_n": 1,
+        "om_bias_mean": 0.0,
         "om_bias_median": 0.0,
-        "om_corr": -0.17,
-        "wu_bias_n": 5,
-        "wu_bias_mean": 0.2,
-        "wu_bias_median": 0.0,
-        "wu_corr": -0.2
+        "om_corr": -0.0,
+        "wu_bias_n": 0,
+        "wu_bias_mean": null,
+        "wu_bias_median": null,
+        "wu_corr": null
       },
-      "Houston": {
+      "Munich": {
         "bias_since": "2026-08-04",
-        "om_bias_n": 8,
-        "om_bias_mean": 0.85,
-        "om_bias_median": 0.55,
-        "om_corr": -0.85,
-        "wu_bias_n": 6,
-        "wu_bias_mean": 0.15,
+        "om_bias_n": 20,
+        "om_bias_mean": -0.35,
+        "om_bias_median": 0.0,
+        "om_corr": 0.35,
+        "wu_bias_n": 17,
+        "wu_bias_mean": -0.35,
         "wu_bias_median": 0.0,
-        "wu_corr": -0.15
+        "wu_corr": 0.35
+      },
+      "Beijing": {
+        "bias_since": "2026-08-04",
+        "om_bias_n": 2,
+        "om_bias_mean": 0.0,
+        "om_bias_median": 0.0,
+        "om_corr": -0.0,
+        "wu_bias_n": 2,
+        "wu_bias_mean": 0.0,
+        "wu_bias_median": 0.0,
+        "wu_corr": -0.0
       },
       "Moscow": {
         "bias_since": "2026-08-04",
@@ -67212,16 +67179,27 @@
         "wu_bias_median": null,
         "wu_corr": null
       },
-      "Atlanta": {
+      "Miami": {
         "bias_since": "2026-08-04",
-        "om_bias_n": 24,
-        "om_bias_mean": 0.49,
-        "om_bias_median": 0.61,
-        "om_corr": -0.49,
-        "wu_bias_n": 23,
-        "wu_bias_mean": 0.88,
-        "wu_bias_median": 0.72,
-        "wu_corr": -0.88
+        "om_bias_n": 6,
+        "om_bias_mean": 0.46,
+        "om_bias_median": 0.55,
+        "om_corr": -0.46,
+        "wu_bias_n": 5,
+        "wu_bias_mean": -0.57,
+        "wu_bias_median": -1.06,
+        "wu_corr": 0.57
+      },
+      "London": {
+        "bias_since": "2026-08-04",
+        "om_bias_n": 7,
+        "om_bias_mean": 0.71,
+        "om_bias_median": 1.0,
+        "om_corr": -0.71,
+        "wu_bias_n": 6,
+        "wu_bias_mean": 0.67,
+        "wu_bias_median": 1.0,
+        "wu_corr": -0.67
       },
       "Denver": {
         "bias_since": "2026-08-04",
@@ -67234,27 +67212,16 @@
         "wu_bias_median": -4.95,
         "wu_corr": 4.95
       },
-      "Seattle": {
+      "Panama City": {
         "bias_since": "2026-08-04",
-        "om_bias_n": 22,
-        "om_bias_mean": 0.11,
-        "om_bias_median": 0.17,
-        "om_corr": -0.11,
-        "wu_bias_n": 20,
-        "wu_bias_mean": 0.49,
-        "wu_bias_median": 0.55,
-        "wu_corr": -0.49
-      },
-      "Milan": {
-        "bias_since": "2026-08-04",
-        "om_bias_n": 28,
-        "om_bias_mean": 0.46,
-        "om_bias_median": 0.0,
-        "om_corr": -0.46,
-        "wu_bias_n": 24,
-        "wu_bias_mean": 0.17,
+        "om_bias_n": 1,
+        "om_bias_mean": 2.0,
+        "om_bias_median": 2.0,
+        "om_corr": -2.0,
+        "wu_bias_n": 1,
+        "wu_bias_mean": 1.0,
         "wu_bias_median": 1.0,
-        "wu_corr": -0.17
+        "wu_corr": -1.0
       },
       "Hong Kong": {
         "bias_since": "2026-08-04",
@@ -67267,71 +67234,104 @@
         "wu_bias_median": null,
         "wu_corr": null
       },
-      "Toronto": {
-        "bias_since": "2026-08-04",
-        "om_bias_n": 14,
-        "om_bias_mean": 0.71,
-        "om_bias_median": 1.0,
-        "om_corr": -0.71,
-        "wu_bias_n": 12,
-        "wu_bias_mean": 0.5,
-        "wu_bias_median": 0.5,
-        "wu_corr": -0.5
-      },
-      "Chengdu": {
-        "bias_since": "2026-08-04",
-        "om_bias_n": 6,
-        "om_bias_mean": -0.33,
-        "om_bias_median": 0.0,
-        "om_corr": 0.33,
-        "wu_bias_n": 6,
-        "wu_bias_mean": 0.17,
-        "wu_bias_median": 0.0,
-        "wu_corr": -0.17
-      },
-      "Panama City": {
+      "Busan": {
         "bias_since": "2026-08-04",
         "om_bias_n": 1,
-        "om_bias_mean": 2.0,
-        "om_bias_median": 2.0,
-        "om_corr": -2.0,
+        "om_bias_mean": 1.0,
+        "om_bias_median": 1.0,
+        "om_corr": -1.0,
         "wu_bias_n": 1,
         "wu_bias_mean": 1.0,
         "wu_bias_median": 1.0,
         "wu_corr": -1.0
       },
-      "Nyc": {
+      "Houston": {
         "bias_since": "2026-08-04",
-        "om_bias_n": 17,
-        "om_bias_mean": -0.32,
-        "om_bias_median": -0.28,
-        "om_corr": 0.32,
-        "wu_bias_n": 16,
-        "wu_bias_mean": -0.84,
-        "wu_bias_median": -0.83,
-        "wu_corr": 0.84
+        "om_bias_n": 8,
+        "om_bias_mean": 0.85,
+        "om_bias_median": 0.55,
+        "om_corr": -0.85,
+        "wu_bias_n": 6,
+        "wu_bias_mean": 0.15,
+        "wu_bias_median": 0.0,
+        "wu_corr": -0.15
       },
-      "Buenos Aires": {
+      "Chongqing": {
+        "bias_since": "2026-08-04",
+        "om_bias_n": 4,
+        "om_bias_mean": 0.25,
+        "om_bias_median": 0.0,
+        "om_corr": -0.25,
+        "wu_bias_n": 4,
+        "wu_bias_mean": 0.0,
+        "wu_bias_median": 0.0,
+        "wu_corr": -0.0
+      },
+      "San Francisco": {
+        "bias_since": "2026-08-04",
+        "om_bias_n": 8,
+        "om_bias_mean": 0.46,
+        "om_bias_median": -0.23,
+        "om_corr": -0.46,
+        "wu_bias_n": 7,
+        "wu_bias_mean": 0.71,
+        "wu_bias_median": 0.72,
+        "wu_corr": -0.71
+      },
+      "Taipei": {
         "bias_since": "2026-08-04",
         "om_bias_n": 1,
-        "om_bias_mean": 1.0,
-        "om_bias_median": 1.0,
-        "om_corr": -1.0,
+        "om_bias_mean": 0.0,
+        "om_bias_median": 0.0,
+        "om_corr": -0.0,
         "wu_bias_n": 1,
         "wu_bias_mean": 0.0,
         "wu_bias_median": 0.0,
         "wu_corr": -0.0
       },
-      "Istanbul": {
+      "Guangzhou": {
         "bias_since": "2026-08-04",
         "om_bias_n": 3,
-        "om_bias_mean": 1.0,
-        "om_bias_median": 1.0,
-        "om_corr": -1.0,
-        "wu_bias_n": 0,
-        "wu_bias_mean": null,
-        "wu_bias_median": null,
-        "wu_corr": null
+        "om_bias_mean": 0.33,
+        "om_bias_median": 0.0,
+        "om_corr": -0.33,
+        "wu_bias_n": 3,
+        "wu_bias_mean": -0.33,
+        "wu_bias_median": 0.0,
+        "wu_corr": 0.33
+      },
+      "Tokyo": {
+        "bias_since": "2026-08-04",
+        "om_bias_n": 1,
+        "om_bias_mean": 0.0,
+        "om_bias_median": 0.0,
+        "om_corr": -0.0,
+        "wu_bias_n": 1,
+        "wu_bias_mean": -2.0,
+        "wu_bias_median": -2.0,
+        "wu_corr": 2.0
+      },
+      "Kuala Lumpur": {
+        "bias_since": "2026-08-04",
+        "om_bias_n": 1,
+        "om_bias_mean": -2.0,
+        "om_bias_median": -2.0,
+        "om_corr": 2.0,
+        "wu_bias_n": 1,
+        "wu_bias_mean": -2.0,
+        "wu_bias_median": -2.0,
+        "wu_corr": 2.0
+      },
+      "Shanghai": {
+        "bias_since": "2026-08-04",
+        "om_bias_n": 1,
+        "om_bias_mean": -1.0,
+        "om_bias_median": -1.0,
+        "om_corr": 1.0,
+        "wu_bias_n": 1,
+        "wu_bias_mean": 0.0,
+        "wu_bias_median": 0.0,
+        "wu_corr": -0.0
       }
     },
     "forecast_bias_since": "2026-08-04",
@@ -74646,12 +74646,12 @@
       "events_top_yes": 60
     },
     "share_count_assumed": 10.0,
-    "resolved_skips": 23064,
-    "would_have_won_total": 19547,
+    "resolved_skips": 23068,
+    "would_have_won_total": 19551,
     "would_have_won_pct": 84.8,
-    "total_pnl_if_bought": 4942.96,
-    "pnl_n": 22872,
-    "resolutions_fetched": 0,
+    "total_pnl_if_bought": 4943.53,
+    "pnl_n": 22876,
+    "resolutions_fetched": 1,
     "by_reason": [
       {
         "reason": "yes_price_max",
@@ -74659,13 +74659,13 @@
         "with_temp": 18558,
         "with_slug": 18558,
         "with_price": 18558,
-        "resolved": 18508,
-        "would_have_won": 16880,
+        "resolved": 18512,
+        "would_have_won": 16884,
         "would_have_lost": 1628,
-        "unknown_outcome": 50,
+        "unknown_outcome": 46,
         "avg_price": 0.8962,
-        "total_pnl_if_bought": 2951.79,
-        "pnl_n": 18508,
+        "total_pnl_if_bought": 2952.36,
+        "pnl_n": 18512,
         "would_have_won_pct": 91.2,
         "filter_costly": true,
         "filter_helpful": false
@@ -75069,13 +75069,13 @@
         "with_temp": 9301,
         "with_slug": 9301,
         "with_price": 9301,
-        "resolved": 9267,
-        "would_have_won": 9173,
+        "resolved": 9271,
+        "would_have_won": 9177,
         "would_have_lost": 94,
-        "unknown_outcome": 34,
+        "unknown_outcome": 30,
         "avg_price": 0.9831,
-        "total_pnl_if_bought": 631.05,
-        "pnl_n": 9267,
+        "total_pnl_if_bought": 631.62,
+        "pnl_n": 9271,
         "would_have_won_pct": 99.0,
         "filter_costly": true,
         "filter_helpful": false
@@ -75207,13 +75207,13 @@
         "with_temp": 1803,
         "with_slug": 1803,
         "with_price": 1803,
-        "resolved": 1796,
-        "would_have_won": 1768,
+        "resolved": 1797,
+        "would_have_won": 1769,
         "would_have_lost": 28,
-        "unknown_outcome": 7,
+        "unknown_outcome": 6,
         "avg_price": 0.9776,
-        "total_pnl_if_bought": 123.16,
-        "pnl_n": 1796,
+        "total_pnl_if_bought": 123.61,
+        "pnl_n": 1797,
         "would_have_won_pct": 98.4,
         "filter_costly": true,
         "filter_helpful": false
@@ -75345,13 +75345,13 @@
         "with_temp": 1598,
         "with_slug": 1598,
         "with_price": 1598,
-        "resolved": 1591,
-        "would_have_won": 1567,
+        "resolved": 1592,
+        "would_have_won": 1568,
         "would_have_lost": 24,
-        "unknown_outcome": 7,
+        "unknown_outcome": 6,
         "avg_price": 0.978,
-        "total_pnl_if_bought": 110.03,
-        "pnl_n": 1591,
+        "total_pnl_if_bought": 110.48,
+        "pnl_n": 1592,
         "would_have_won_pct": 98.5,
         "filter_costly": true,
         "filter_helpful": false
@@ -76094,42 +76094,42 @@
       "om_wu_agree_within_1c_pct": 78.3,
       "avg_abs_delta_would_win_c": 0.92,
       "avg_abs_delta_would_lose_c": 0.91,
-      "delta_would_win_n": 4057,
+      "delta_would_win_n": 4058,
       "delta_would_lose_n": 1126,
       "overall": {
         "group": "all",
         "count": 5201,
-        "resolved": 5183,
-        "would_have_won": 4057,
+        "resolved": 5184,
+        "would_have_won": 4058,
         "would_have_lost": 1126,
         "would_have_won_pct": 78.3,
         "om_match": 1989,
-        "om_match_resolved": 5183,
+        "om_match_resolved": 5184,
         "om_match_pct": 38.4,
         "wu_match": 1796,
-        "wu_match_resolved": 4760,
+        "wu_match_resolved": 4761,
         "wu_match_pct": 37.7,
         "avg_price": 0.7552,
-        "total_pnl_if_bought": 1434.86,
-        "pnl_n": 5183
+        "total_pnl_if_bought": 1435.31,
+        "pnl_n": 5184
       },
       "by_local_slot": [
         {
           "group": "14:15-14:30",
           "count": 3974,
-          "resolved": 3957,
-          "would_have_won": 3186,
+          "resolved": 3958,
+          "would_have_won": 3187,
           "would_have_lost": 771,
           "would_have_won_pct": 80.5,
           "om_match": 1468,
-          "om_match_resolved": 3957,
+          "om_match_resolved": 3958,
           "om_match_pct": 37.1,
           "wu_match": 1393,
-          "wu_match_resolved": 3633,
+          "wu_match_resolved": 3634,
           "wu_match_pct": 38.3,
           "avg_price": 0.7789,
-          "total_pnl_if_bought": 1041.19,
-          "pnl_n": 3957
+          "total_pnl_if_bought": 1041.64,
+          "pnl_n": 3958
         },
         {
           "group": "14:45-15:00",
@@ -76374,19 +76374,19 @@
         {
           "group": "yes_price_max",
           "count": 3335,
-          "resolved": 3325,
-          "would_have_won": 2982,
+          "resolved": 3326,
+          "would_have_won": 2983,
           "would_have_lost": 343,
           "would_have_won_pct": 89.7,
           "om_match": 1219,
-          "om_match_resolved": 3325,
+          "om_match_resolved": 3326,
           "om_match_pct": 36.7,
           "wu_match": 1162,
-          "wu_match_resolved": 3065,
+          "wu_match_resolved": 3066,
           "wu_match_pct": 37.9,
           "avg_price": 0.8752,
-          "total_pnl_if_bought": 727.01,
-          "pnl_n": 3325
+          "total_pnl_if_bought": 727.46,
+          "pnl_n": 3326
         },
         {
           "group": "yes_price_min",
@@ -76682,19 +76682,19 @@
         {
           "group": "0.95\u20131.00",
           "count": 1324,
-          "resolved": 1317,
-          "would_have_won": 1296,
+          "resolved": 1318,
+          "would_have_won": 1297,
           "would_have_lost": 21,
           "would_have_won_pct": 98.4,
           "om_match": 443,
-          "om_match_resolved": 1317,
+          "om_match_resolved": 1318,
           "om_match_pct": 33.6,
           "wu_match": 441,
-          "wu_match_resolved": 1216,
-          "wu_match_pct": 36.3,
+          "wu_match_resolved": 1217,
+          "wu_match_pct": 36.2,
           "avg_price": 0.9783,
-          "total_pnl_if_bought": 75.44,
-          "pnl_n": 1317
+          "total_pnl_if_bought": 75.89,
+          "pnl_n": 1318
         }
       ],
       "by_spread_band": [
@@ -76871,19 +76871,19 @@
         {
           "group": "unknown",
           "count": 4265,
-          "resolved": 4247,
-          "would_have_won": 3494,
+          "resolved": 4248,
+          "would_have_won": 3495,
           "would_have_lost": 753,
           "would_have_won_pct": 82.3,
           "om_match": 1576,
-          "om_match_resolved": 4247,
+          "om_match_resolved": 4248,
           "om_match_pct": 37.1,
           "wu_match": 1484,
-          "wu_match_resolved": 3927,
+          "wu_match_resolved": 3928,
           "wu_match_pct": 37.8,
           "avg_price": 0.7993,
-          "total_pnl_if_bought": 992.69,
-          "pnl_n": 4247
+          "total_pnl_if_bought": 993.14,
+          "pnl_n": 4248
         }
       ]
     }
@@ -77822,7 +77822,7 @@
   },
   "timezone_skip_denylist": {
     "date": "2026-12-20",
-    "refreshed_at": "2026-12-20T03:01:19.292829+00:00",
+    "refreshed_at": "2026-12-20T04:01:16.635509+00:00",
     "bottom_n": 7,
     "min_count": 3,
     "min_count_floor": 3,
