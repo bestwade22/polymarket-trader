@@ -19814,5 +19814,21 @@
     "floor_price": 0.94,
     "current_mid": 0.545,
     "reason": "tier1"
+  },
+  {
+    "market_id": "0x022b0e26a35c894ea88fa50488905844b9000b00000000000000000000000400",
+    "token_id": "980697787082802513588380842598823874030470820449680883139609183720155644928",
+    "order_id": "0x60ed6f39bf2f680c4405ac09495c628895158fedb4731e68c86aa983da4447c9",
+    "sold_at": "2026-12-20T15:00:25.609921+00:00",
+    "action": "sell_order_placed",
+    "strategy": "sell_win",
+    "event_slug": "highest-temperature-in-munich-on-december-20-2026",
+    "price": 0.96,
+    "size": 10.0,
+    "avg_buy_price": 0.63,
+    "tier": "tier2",
+    "floor_price": 0.96,
+    "current_mid": 0.48,
+    "reason": "tier2"
   }
 ]
