@@ -1,0 +1,35 @@
+{
+  "run_at": "2026-12-20T05:45:53.170308+00:00",
+  "strategy": "highest_yes",
+  "selections": [],
+  "skipped_bought": [
+    {
+      "event_id": "1580726",
+      "city": "Tokyo",
+      "timezone": "Japan (UTC+9)",
+      "reason": "low_win_summary_timezone",
+      "forecast_temp_f": 54,
+      "forecast_temp_c": 12,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 39,
+      "forecast_wu_temp_c": 4
+    },
+    {
+      "event_id": "1580758",
+      "city": "Busan",
+      "market_id": "7895966",
+      "group_item_title": "6\u00b0C",
+      "event_slug": "highest-temperature-in-busan-on-december-20-2026",
+      "reason": "open_interest_min",
+      "open_interest": 8839.913874000002,
+      "open_interest_min": 10000.0,
+      "selection_price": 0.65,
+      "forecast_temp_f": 41,
+      "forecast_temp_c": 5,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 41,
+      "forecast_wu_temp_c": 5,
+      "forecast_delta_c": -1.0
+    }
+  ]
+}
