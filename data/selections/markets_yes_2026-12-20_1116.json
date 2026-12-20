@@ -1,0 +1,73 @@
+{
+  "run_at": "2026-12-20T11:16:18.256119+00:00",
+  "strategy": "highest_yes",
+  "selections": [],
+  "skipped_bought": [
+    {
+      "event_id": "1580756",
+      "city": "Moscow",
+      "market_id": "7895946",
+      "group_item_title": "0\u00b0C",
+      "event_slug": "highest-temperature-in-moscow-on-december-20-2026",
+      "reason": "yes_price_max",
+      "selection_price": 0.835,
+      "yes_price_max": 0.7,
+      "forecast_temp_f": 34,
+      "forecast_temp_c": 1,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 32,
+      "forecast_wu_temp_c": 0,
+      "forecast_delta_c": 1.0
+    },
+    {
+      "event_id": "1580762",
+      "city": "Jeddah",
+      "market_id": "7896013",
+      "group_item_title": "33\u00b0C",
+      "event_slug": "highest-temperature-in-jeddah-on-december-20-2026",
+      "reason": "yes_price_max",
+      "selection_price": 0.96,
+      "yes_price_max": 0.7,
+      "forecast_temp_f": 93,
+      "forecast_temp_c": 34,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 91,
+      "forecast_wu_temp_c": 33,
+      "forecast_delta_c": 1.0
+    },
+    {
+      "event_id": "1580721",
+      "city": "Ankara",
+      "market_id": "7895741",
+      "group_item_title": "9\u00b0C",
+      "event_slug": "highest-temperature-in-ankara-on-december-20-2026",
+      "reason": "open_interest_min",
+      "open_interest": 7745.545688,
+      "open_interest_min": 10000.0,
+      "selection_price": 0.555,
+      "forecast_temp_f": 46,
+      "forecast_temp_c": 8,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 46,
+      "forecast_wu_temp_c": 8,
+      "forecast_delta_c": -1.0
+    },
+    {
+      "event_id": "1580757",
+      "city": "Istanbul",
+      "market_id": "7895959",
+      "group_item_title": "17\u00b0C",
+      "event_slug": "highest-temperature-in-istanbul-on-december-20-2026",
+      "reason": "open_interest_min",
+      "open_interest": 5879.341965,
+      "open_interest_min": 10000.0,
+      "selection_price": 0.56,
+      "forecast_temp_f": 61,
+      "forecast_temp_c": 16,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 63,
+      "forecast_wu_temp_c": 17,
+      "forecast_delta_c": -1.0
+    }
+  ]
+}
