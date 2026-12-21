@@ -19830,5 +19830,21 @@
     "floor_price": 0.96,
     "current_mid": 0.48,
     "reason": "tier2"
+  },
+  {
+    "market_id": "0x02de36fdd13ab1ea2bae53063377e7526f000b00000000000000000000000200",
+    "token_id": "1297245282750982250226833206527147045732840418114053472548788541964188385792",
+    "order_id": "0x1144bc9855a0d4ebf038c4779943dbb718ff14884c518b8335745074a11cb3fe",
+    "sold_at": "2026-12-21T07:00:26.635498+00:00",
+    "action": "sell_order_placed",
+    "strategy": "sell_win",
+    "event_slug": "highest-temperature-in-guangzhou-on-december-21-2026",
+    "price": 0.94,
+    "size": 10.0,
+    "avg_buy_price": 0.489,
+    "tier": "tier1",
+    "floor_price": 0.94,
+    "current_mid": 0.422,
+    "reason": "tier1"
   }
 ]
