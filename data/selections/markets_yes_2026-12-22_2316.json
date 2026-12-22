@@ -1,0 +1,56 @@
+{
+  "run_at": "2026-12-22T23:16:07.433593+00:00",
+  "strategy": "highest_yes",
+  "selections": [],
+  "skipped_bought": [
+    {
+      "event_id": "1591040",
+      "city": "Seattle",
+      "market_id": "7938264",
+      "group_item_title": "36\u00b0F to 37\u00b0F",
+      "event_slug": "highest-temperature-in-seattle-on-december-22-2026",
+      "reason": "yes_price_max",
+      "selection_price": 0.85,
+      "yes_price_max": 0.7,
+      "forecast_temp_f": 37,
+      "forecast_temp_c": 3,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 41,
+      "forecast_wu_temp_c": 5,
+      "forecast_delta_c": 0.22
+    },
+    {
+      "event_id": "1591042",
+      "city": "Los Angeles",
+      "market_id": "7938285",
+      "group_item_title": "60\u00b0F to 61\u00b0F",
+      "event_slug": "highest-temperature-in-los-angeles-on-december-22-2026",
+      "reason": "yes_price_max",
+      "selection_price": 0.9925,
+      "yes_price_max": 0.7,
+      "forecast_temp_f": 62,
+      "forecast_temp_c": 17,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 63,
+      "forecast_wu_temp_c": 17,
+      "forecast_delta_c": 0.89
+    },
+    {
+      "event_id": "1591043",
+      "city": "San Francisco",
+      "market_id": "7938297",
+      "group_item_title": "52\u00b0F to 53\u00b0F",
+      "event_slug": "highest-temperature-in-san-francisco-on-december-22-2026",
+      "reason": "open_interest_min",
+      "open_interest": 5623.701453000001,
+      "open_interest_min": 10000.0,
+      "selection_price": 0.575,
+      "forecast_temp_f": 57,
+      "forecast_temp_c": 14,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 55,
+      "forecast_wu_temp_c": 13,
+      "forecast_delta_c": 2.33
+    }
+  ]
+}
