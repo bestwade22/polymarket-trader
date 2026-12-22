@@ -19958,5 +19958,21 @@
     "floor_price": 0.94,
     "current_mid": 0.715,
     "reason": "tier1"
+  },
+  {
+    "market_id": "0x02f494ee599807946c90701207094849a5000b00000000000000000000000500",
+    "token_id": "1336764265334425650376933166062323152440218150783203065978094877336081007872",
+    "order_id": "0x4cea457fc6509840a9c5167a5c55ebec678f423788f56b55b1714a86bdc8bb2f",
+    "sold_at": "2026-12-22T21:00:24.568644+00:00",
+    "action": "sell_order_placed",
+    "strategy": "sell_win",
+    "event_slug": "highest-temperature-in-dallas-on-december-22-2026",
+    "price": 0.94,
+    "size": 10.0,
+    "avg_buy_price": 0.49,
+    "tier": "tier1",
+    "floor_price": 0.94,
+    "current_mid": 0.48,
+    "reason": "tier1"
   }
 ]
