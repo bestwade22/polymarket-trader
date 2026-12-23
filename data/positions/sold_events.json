@@ -20134,5 +20134,21 @@
     "floor_price": 0.96,
     "current_mid": 0.39,
     "reason": "tier2"
+  },
+  {
+    "market_id": "0x0256bd3c4777403bbaf68bbe9c00ed5659000b00000000000000000000000800",
+    "token_id": "1057880599920046962701046986029126296695922743833552260886102022991401453568",
+    "order_id": "0xe4e211d6b0ae2c88e6db8887bfd008a713edad5e664974303b34c8ed486e49e5",
+    "sold_at": "2026-12-23T22:00:30.060035+00:00",
+    "action": "sell_order_placed",
+    "strategy": "sell_win",
+    "event_slug": "highest-temperature-in-toronto-on-december-23-2026",
+    "price": 0.98,
+    "size": 9.99,
+    "avg_buy_price": 0.45,
+    "tier": "tier3",
+    "floor_price": 0.98,
+    "current_mid": 0.425,
+    "reason": "tier3"
   }
 ]
