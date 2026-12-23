@@ -20054,5 +20054,37 @@
     "floor_price": 0.96,
     "current_mid": 0.65,
     "reason": "tier2"
+  },
+  {
+    "market_id": "0x02cf0514026b91730e01971f3fdc0e42d4000b00000000000000000000000700",
+    "token_id": "1270398087761201187274129051839174912804887901728516095203740859280492857088",
+    "order_id": "0x3c5f988c91e32ede878edd5d3e417e21900e34314c8641db4b0a064884a91be2",
+    "sold_at": "2026-12-23T14:00:26.382308+00:00",
+    "action": "sell_order_placed",
+    "strategy": "sell_win",
+    "event_slug": "highest-temperature-in-amsterdam-on-december-23-2026",
+    "price": 0.94,
+    "size": 10.0,
+    "avg_buy_price": 0.49,
+    "tier": "tier1",
+    "floor_price": 0.94,
+    "current_mid": 0.455,
+    "reason": "tier1"
+  },
+  {
+    "market_id": "0x02ef75f33df5c0d5ed132984748316d939000b00000000000000000000000300",
+    "token_id": "1327716207763328065943794478652179332189311985153872770329453821074803262208",
+    "order_id": "0xec4a6233ab31f3e4deda836d346af132b0c7febf89800bdfe552decd46560d6f",
+    "sold_at": "2026-12-23T14:00:27.728562+00:00",
+    "action": "sell_order_placed",
+    "strategy": "sell_win",
+    "event_slug": "highest-temperature-in-milan-on-december-23-2026",
+    "price": 0.94,
+    "size": 10.0,
+    "avg_buy_price": 0.418,
+    "tier": "tier1",
+    "floor_price": 0.94,
+    "current_mid": 0.3135,
+    "reason": "tier1"
   }
 ]
