@@ -20022,5 +20022,21 @@
     "floor_price": 0.94,
     "current_mid": 0.76,
     "reason": "tier1"
+  },
+  {
+    "market_id": "0x02e906268f5be0ad39ad3cb0acfa411c58000b00000000000000000000000500",
+    "token_id": "1316343513313404399404071563096286219794808496308345739803910138579113739520",
+    "order_id": "0x29f2a68d9300b66d60b7e5e265c2b8a25f62500eddf1f8f192a9aaebd0d64f36",
+    "sold_at": "2026-12-23T12:00:28.303509+00:00",
+    "action": "sell_order_placed",
+    "strategy": "sell_win",
+    "event_slug": "highest-temperature-in-ankara-on-december-23-2026",
+    "price": 0.94,
+    "size": 10.0,
+    "avg_buy_price": 0.53,
+    "tier": "tier1",
+    "floor_price": 0.94,
+    "current_mid": 0.525,
+    "reason": "tier1"
   }
 ]
