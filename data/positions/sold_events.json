@@ -20086,5 +20086,21 @@
     "floor_price": 0.94,
     "current_mid": 0.3135,
     "reason": "tier1"
+  },
+  {
+    "market_id": "0x02cf0514026b91730e01971f3fdc0e42d4000b00000000000000000000000700",
+    "token_id": "1270398087761201187274129051839174912804887901728516095203740859280492857088",
+    "order_id": "0xa2e0a5c0be5b99ce80c7e9261273af32fcc1442ab86b649be5373c995aaf7e59",
+    "sold_at": "2026-12-23T15:00:26.030996+00:00",
+    "action": "sell_order_placed",
+    "strategy": "sell_win",
+    "event_slug": "highest-temperature-in-amsterdam-on-december-23-2026",
+    "price": 0.96,
+    "size": 10.0,
+    "avg_buy_price": 0.49,
+    "tier": "tier2",
+    "floor_price": 0.96,
+    "current_mid": 0.57,
+    "reason": "tier2"
   }
 ]
