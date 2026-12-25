@@ -20214,5 +20214,21 @@
     "floor_price": 0.94,
     "current_mid": 0.864,
     "reason": "tier1"
+  },
+  {
+    "market_id": "0x0225819ea170419c8d3eded8daa913a5b7000b00000000000000000000000500",
+    "token_id": "970893640515100909377677088445768293309666955679760036985835017764492805376",
+    "order_id": "0x018d86e0c54b5006258a79107dfd01448d776862ef83030a8673c2ddf0840fd2",
+    "sold_at": "2026-12-25T22:00:27.237460+00:00",
+    "action": "sell_order_placed",
+    "strategy": "sell_win",
+    "event_slug": "highest-temperature-in-chicago-on-december-25-2026",
+    "price": 0.96,
+    "size": 9.9999,
+    "avg_buy_price": 0.45,
+    "tier": "tier2",
+    "floor_price": 0.96,
+    "current_mid": 0.43,
+    "reason": "tier2"
   }
 ]
