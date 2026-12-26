@@ -20262,5 +20262,21 @@
     "floor_price": 0.94,
     "current_mid": 0.845,
     "reason": "tier1"
+  },
+  {
+    "market_id": "0x022b474ec7c689ad8377584acade525224000b00000000000000000000000300",
+    "token_id": "981092268857285228002027143399872229477631090510387673311297561589079606016",
+    "order_id": "0x477052e4d08affbe4227039f4a1303f1341f58fd97d5fc4c29c8939bf2ac620f",
+    "sold_at": "2026-12-26T07:00:29.022019+00:00",
+    "action": "sell_order_placed",
+    "strategy": "sell_win",
+    "event_slug": "highest-temperature-in-singapore-on-december-26-2026",
+    "price": 0.94,
+    "size": 10.0,
+    "avg_buy_price": 0.65,
+    "tier": "tier1",
+    "floor_price": 0.94,
+    "current_mid": 0.715,
+    "reason": "tier1"
   }
 ]
