@@ -1,0 +1,23 @@
+{
+  "run_at": "2026-12-26T10:45:54.428812+00:00",
+  "strategy": "highest_yes",
+  "selections": [],
+  "skipped_bought": [
+    {
+      "event_id": "1610580",
+      "city": "Karachi",
+      "market_id": "8020542",
+      "group_item_title": "24\u00b0C",
+      "event_slug": "highest-temperature-in-karachi-on-december-26-2026",
+      "reason": "yes_price_max",
+      "selection_price": 0.994,
+      "yes_price_max": 0.7,
+      "forecast_temp_f": 77,
+      "forecast_temp_c": 25,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 72,
+      "forecast_wu_temp_c": 22,
+      "forecast_delta_c": 1.0
+    }
+  ]
+}
