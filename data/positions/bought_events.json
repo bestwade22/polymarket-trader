@@ -12247,5 +12247,14 @@
     "bought_at": "2026-12-25T21:46:43.711709+00:00",
     "price": 0.73,
     "size": 10
+  },
+  {
+    "event_id": "1610534",
+    "market_id": "8020341",
+    "strategy": "highest_yes",
+    "order_id": "0x72a69c3349de24dbd51bb58b5d2a2ca5e66bbe2ec371dcd1f3009b4071de6541",
+    "bought_at": "2026-12-26T05:15:58.528759+00:00",
+    "price": 0.62,
+    "size": 10
   }
 ]

@@ -1,0 +1,66 @@
+{
+  "run_at": "2026-12-26T05:15:58.546857+00:00",
+  "strategy": "highest_yes",
+  "selections": [
+    {
+      "event_id": "1610534",
+      "city": "Busan",
+      "market_id": "8020341",
+      "groupItemTitle": "0\u00b0C",
+      "yes_price": 0.6,
+      "yes_token_id": "1157137338894698418498390377172507530467571142727575421097378362178249164288",
+      "buy_price": 0.62,
+      "share_count": 10,
+      "neg_risk": true,
+      "tick_size": "0.01",
+      "order_min_size": 5,
+      "strategy": "highest_yes",
+      "forecast_temp_f": 34,
+      "forecast_temp_c": 1,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 34,
+      "forecast_wu_temp_c": 1,
+      "on_edge": true,
+      "position_id": "1157137338894698418498390377172507530467571142727575421097378362178249164288",
+      "market_version": "v2",
+      "order_price": 0.6,
+      "selection_price": 0.6,
+      "gamma_yes_price": 0.735,
+      "best_bid": 0.58,
+      "best_ask": 0.62,
+      "spread": 0.04,
+      "clob_buy_price": 0.62,
+      "last_trade_price": 0.76,
+      "midpoint": 0.6,
+      "outcomePrices": [
+        0.735,
+        0.265
+      ],
+      "competitive": 0.9476651898884124,
+      "event_slug": "highest-temperature-in-busan-on-december-26-2026",
+      "open_interest": 13568.749496000002,
+      "runner_up_yes": 0.32,
+      "runner_up_temp": "1\u00b0C",
+      "yes_gap": 0.415,
+      "top_yes": 0.735,
+      "order_status": "live",
+      "order_id": "0x72a69c3349de24dbd51bb58b5d2a2ca5e66bbe2ec371dcd1f3009b4071de6541",
+      "dry_run": false,
+      "order_type": "GTD",
+      "expires_at": "2026-12-26T05:40:57+00:00"
+    }
+  ],
+  "skipped_bought": [
+    {
+      "event_id": "1610462",
+      "city": "Tokyo",
+      "timezone": "Japan (UTC+9)",
+      "reason": "low_win_summary_timezone",
+      "forecast_temp_f": 50,
+      "forecast_temp_c": 10,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 45,
+      "forecast_wu_temp_c": 7
+    }
+  ]
+}
