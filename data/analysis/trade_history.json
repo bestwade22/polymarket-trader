@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-26T00:00:39.563870+00:00",
+  "synced_at": "2026-12-26T01:00:41.117014+00:00",
   "wallet": "0xe8dccecc574ae33cbbdb946d0fc9cfa86cabd8a4",
   "records": [
     {
@@ -68151,38 +68151,27 @@
       }
     },
     "city_forecast_bias": {
-      "Jeddah": {
+      "Los Angeles": {
         "bias_since": "2026-08-04",
-        "om_bias_n": 3,
-        "om_bias_mean": 1.0,
-        "om_bias_median": 1.0,
-        "om_corr": -1.0,
-        "wu_bias_n": 3,
-        "wu_bias_mean": 0.0,
-        "wu_bias_median": 0.0,
-        "wu_corr": -0.0
+        "om_bias_n": 2,
+        "om_bias_mean": 1.25,
+        "om_bias_median": 1.25,
+        "om_corr": -1.25,
+        "wu_bias_n": 2,
+        "wu_bias_mean": -0.75,
+        "wu_bias_median": -0.75,
+        "wu_corr": 0.75
       },
-      "Madrid": {
+      "Chengdu": {
         "bias_since": "2026-08-04",
-        "om_bias_n": 34,
-        "om_bias_mean": -0.03,
+        "om_bias_n": 6,
+        "om_bias_mean": -0.33,
         "om_bias_median": 0.0,
-        "om_corr": 0.03,
-        "wu_bias_n": 30,
-        "wu_bias_mean": -0.13,
+        "om_corr": 0.33,
+        "wu_bias_n": 6,
+        "wu_bias_mean": 0.17,
         "wu_bias_median": 0.0,
-        "wu_corr": 0.13
-      },
-      "Amsterdam": {
-        "bias_since": "2026-08-04",
-        "om_bias_n": 13,
-        "om_bias_mean": 0.15,
-        "om_bias_median": 0.0,
-        "om_corr": -0.15,
-        "wu_bias_n": 11,
-        "wu_bias_mean": -0.09,
-        "wu_bias_median": 0.0,
-        "wu_corr": 0.09
+        "wu_corr": -0.17
       },
       "Ankara": {
         "bias_since": "2026-08-04",
@@ -68195,38 +68184,49 @@
         "wu_bias_median": -1.0,
         "wu_corr": 1.11
       },
-      "Wellington": {
+      "Amsterdam": {
         "bias_since": "2026-08-04",
-        "om_bias_n": 2,
-        "om_bias_mean": 0.5,
-        "om_bias_median": 0.5,
-        "om_corr": -0.5,
-        "wu_bias_n": 2,
-        "wu_bias_mean": 3.0,
-        "wu_bias_median": 3.0,
-        "wu_corr": -3.0
-      },
-      "Helsinki": {
-        "bias_since": "2026-08-04",
-        "om_bias_n": 6,
-        "om_bias_mean": 0.17,
-        "om_bias_median": 0.5,
-        "om_corr": -0.17,
-        "wu_bias_n": 6,
-        "wu_bias_mean": 0.0,
+        "om_bias_n": 13,
+        "om_bias_mean": 0.15,
+        "om_bias_median": 0.0,
+        "om_corr": -0.15,
+        "wu_bias_n": 11,
+        "wu_bias_mean": -0.09,
         "wu_bias_median": 0.0,
-        "wu_corr": -0.0
+        "wu_corr": 0.09
       },
-      "Los Angeles": {
+      "Mexico City": {
+        "bias_since": "2026-08-04",
+        "om_bias_n": 7,
+        "om_bias_mean": 0.14,
+        "om_bias_median": 0.0,
+        "om_corr": -0.14,
+        "wu_bias_n": 5,
+        "wu_bias_mean": -0.2,
+        "wu_bias_median": -1.0,
+        "wu_corr": 0.2
+      },
+      "Denver": {
         "bias_since": "2026-08-04",
         "om_bias_n": 2,
-        "om_bias_mean": 1.25,
-        "om_bias_median": 1.25,
-        "om_corr": -1.25,
+        "om_bias_mean": 0.55,
+        "om_bias_median": 0.55,
+        "om_corr": -0.55,
         "wu_bias_n": 2,
-        "wu_bias_mean": -0.75,
-        "wu_bias_median": -0.75,
-        "wu_corr": 0.75
+        "wu_bias_mean": -4.95,
+        "wu_bias_median": -4.95,
+        "wu_corr": 4.95
+      },
+      "Lucknow": {
+        "bias_since": "2026-08-04",
+        "om_bias_n": 1,
+        "om_bias_mean": 2.0,
+        "om_bias_median": 2.0,
+        "om_corr": -2.0,
+        "wu_bias_n": 1,
+        "wu_bias_mean": 2.0,
+        "wu_bias_median": 2.0,
+        "wu_corr": -2.0
       },
       "Houston": {
         "bias_since": "2026-08-04",
@@ -68239,60 +68239,49 @@
         "wu_bias_median": 0.0,
         "wu_corr": -0.15
       },
-      "Shanghai": {
+      "London": {
+        "bias_since": "2026-08-04",
+        "om_bias_n": 7,
+        "om_bias_mean": 0.71,
+        "om_bias_median": 1.0,
+        "om_corr": -0.71,
+        "wu_bias_n": 6,
+        "wu_bias_mean": 0.67,
+        "wu_bias_median": 1.0,
+        "wu_corr": -0.67
+      },
+      "Taipei": {
         "bias_since": "2026-08-04",
         "om_bias_n": 1,
-        "om_bias_mean": -1.0,
-        "om_bias_median": -1.0,
-        "om_corr": 1.0,
+        "om_bias_mean": 0.0,
+        "om_bias_median": 0.0,
+        "om_corr": -0.0,
         "wu_bias_n": 1,
         "wu_bias_mean": 0.0,
         "wu_bias_median": 0.0,
         "wu_corr": -0.0
       },
-      "Austin": {
-        "bias_since": "2026-08-04",
-        "om_bias_n": 27,
-        "om_bias_mean": 0.04,
-        "om_bias_median": 0.06,
-        "om_corr": -0.04,
-        "wu_bias_n": 23,
-        "wu_bias_mean": -0.42,
-        "wu_bias_median": -0.06,
-        "wu_corr": 0.42
-      },
-      "Kuala Lumpur": {
+      "Tel Aviv": {
         "bias_since": "2026-08-04",
         "om_bias_n": 1,
-        "om_bias_mean": -2.0,
-        "om_bias_median": -2.0,
-        "om_corr": 2.0,
-        "wu_bias_n": 1,
-        "wu_bias_mean": -2.0,
-        "wu_bias_median": -2.0,
-        "wu_corr": 2.0
+        "om_bias_mean": 0.0,
+        "om_bias_median": 0.0,
+        "om_corr": -0.0,
+        "wu_bias_n": 0,
+        "wu_bias_mean": null,
+        "wu_bias_median": null,
+        "wu_corr": null
       },
-      "Dallas": {
+      "Seattle": {
         "bias_since": "2026-08-04",
-        "om_bias_n": 18,
-        "om_bias_mean": 0.26,
+        "om_bias_n": 22,
+        "om_bias_mean": 0.11,
         "om_bias_median": 0.17,
-        "om_corr": -0.26,
-        "wu_bias_n": 16,
-        "wu_bias_mean": 0.11,
-        "wu_bias_median": 0.25,
-        "wu_corr": -0.11
-      },
-      "Miami": {
-        "bias_since": "2026-08-04",
-        "om_bias_n": 6,
-        "om_bias_mean": 0.46,
-        "om_bias_median": 0.55,
-        "om_corr": -0.46,
-        "wu_bias_n": 5,
-        "wu_bias_mean": -0.57,
-        "wu_bias_median": -1.06,
-        "wu_corr": 0.57
+        "om_corr": -0.11,
+        "wu_bias_n": 20,
+        "wu_bias_mean": 0.49,
+        "wu_bias_median": 0.55,
+        "wu_corr": -0.49
       },
       "Chongqing": {
         "bias_since": "2026-08-04",
@@ -68305,23 +68294,111 @@
         "wu_bias_median": 0.0,
         "wu_corr": -0.0
       },
-      "Buenos Aires": {
+      "Shanghai": {
         "bias_since": "2026-08-04",
         "om_bias_n": 1,
-        "om_bias_mean": 1.0,
-        "om_bias_median": 1.0,
-        "om_corr": -1.0,
+        "om_bias_mean": -1.0,
+        "om_bias_median": -1.0,
+        "om_corr": 1.0,
         "wu_bias_n": 1,
         "wu_bias_mean": 0.0,
         "wu_bias_median": 0.0,
         "wu_corr": -0.0
       },
-      "Panama City": {
+      "Helsinki": {
+        "bias_since": "2026-08-04",
+        "om_bias_n": 6,
+        "om_bias_mean": 0.17,
+        "om_bias_median": 0.5,
+        "om_corr": -0.17,
+        "wu_bias_n": 6,
+        "wu_bias_mean": 0.0,
+        "wu_bias_median": 0.0,
+        "wu_corr": -0.0
+      },
+      "Shenzhen": {
+        "bias_since": "2026-08-04",
+        "om_bias_n": 3,
+        "om_bias_mean": 1.0,
+        "om_bias_median": 1.0,
+        "om_corr": -1.0,
+        "wu_bias_n": 3,
+        "wu_bias_mean": 0.67,
+        "wu_bias_median": 1.0,
+        "wu_corr": -0.67
+      },
+      "Toronto": {
+        "bias_since": "2026-08-04",
+        "om_bias_n": 15,
+        "om_bias_mean": 0.73,
+        "om_bias_median": 1.0,
+        "om_corr": -0.73,
+        "wu_bias_n": 13,
+        "wu_bias_mean": 0.69,
+        "wu_bias_median": 1.0,
+        "wu_corr": -0.69
+      },
+      "Cape Town": {
         "bias_since": "2026-08-04",
         "om_bias_n": 1,
-        "om_bias_mean": 2.0,
-        "om_bias_median": 2.0,
-        "om_corr": -2.0,
+        "om_bias_mean": -1.0,
+        "om_bias_median": -1.0,
+        "om_corr": 1.0,
+        "wu_bias_n": 1,
+        "wu_bias_mean": -1.0,
+        "wu_bias_median": -1.0,
+        "wu_corr": 1.0
+      },
+      "Paris": {
+        "bias_since": "2026-08-04",
+        "om_bias_n": 32,
+        "om_bias_mean": 0.09,
+        "om_bias_median": 0.0,
+        "om_corr": -0.09,
+        "wu_bias_n": 30,
+        "wu_bias_mean": -0.17,
+        "wu_bias_median": 0.0,
+        "wu_corr": 0.17
+      },
+      "Miami": {
+        "bias_since": "2026-08-04",
+        "om_bias_n": 6,
+        "om_bias_mean": 0.46,
+        "om_bias_median": 0.55,
+        "om_corr": -0.46,
+        "wu_bias_n": 5,
+        "wu_bias_mean": -0.57,
+        "wu_bias_median": -1.06,
+        "wu_corr": 0.57
+      },
+      "Singapore": {
+        "bias_since": "2026-08-04",
+        "om_bias_n": 6,
+        "om_bias_mean": 1.0,
+        "om_bias_median": 1.0,
+        "om_corr": -1.0,
+        "wu_bias_n": 6,
+        "wu_bias_mean": -0.17,
+        "wu_bias_median": 0.0,
+        "wu_corr": 0.17
+      },
+      "Chicago": {
+        "bias_since": "2026-08-04",
+        "om_bias_n": 11,
+        "om_bias_mean": 0.02,
+        "om_bias_median": 0.06,
+        "om_corr": -0.02,
+        "wu_bias_n": 9,
+        "wu_bias_mean": -0.27,
+        "wu_bias_median": -0.17,
+        "wu_corr": 0.27
+      },
+      "Busan": {
+        "bias_since": "2026-08-04",
+        "om_bias_n": 1,
+        "om_bias_mean": 1.0,
+        "om_bias_median": 1.0,
+        "om_corr": -1.0,
         "wu_bias_n": 1,
         "wu_bias_mean": 1.0,
         "wu_bias_median": 1.0,
@@ -68338,181 +68415,16 @@
         "wu_bias_median": 0.0,
         "wu_corr": 0.39
       },
-      "Lucknow": {
+      "Jeddah": {
         "bias_since": "2026-08-04",
-        "om_bias_n": 1,
-        "om_bias_mean": 2.0,
-        "om_bias_median": 2.0,
-        "om_corr": -2.0,
-        "wu_bias_n": 1,
-        "wu_bias_mean": 2.0,
-        "wu_bias_median": 2.0,
-        "wu_corr": -2.0
-      },
-      "Mexico City": {
-        "bias_since": "2026-08-04",
-        "om_bias_n": 7,
-        "om_bias_mean": 0.14,
-        "om_bias_median": 0.0,
-        "om_corr": -0.14,
-        "wu_bias_n": 5,
-        "wu_bias_mean": -0.2,
-        "wu_bias_median": -1.0,
-        "wu_corr": 0.2
-      },
-      "London": {
-        "bias_since": "2026-08-04",
-        "om_bias_n": 7,
-        "om_bias_mean": 0.71,
-        "om_bias_median": 1.0,
-        "om_corr": -0.71,
-        "wu_bias_n": 6,
-        "wu_bias_mean": 0.67,
-        "wu_bias_median": 1.0,
-        "wu_corr": -0.67
-      },
-      "Denver": {
-        "bias_since": "2026-08-04",
-        "om_bias_n": 2,
-        "om_bias_mean": 0.55,
-        "om_bias_median": 0.55,
-        "om_corr": -0.55,
-        "wu_bias_n": 2,
-        "wu_bias_mean": -4.95,
-        "wu_bias_median": -4.95,
-        "wu_corr": 4.95
-      },
-      "Singapore": {
-        "bias_since": "2026-08-04",
-        "om_bias_n": 6,
+        "om_bias_n": 3,
         "om_bias_mean": 1.0,
         "om_bias_median": 1.0,
         "om_corr": -1.0,
-        "wu_bias_n": 6,
-        "wu_bias_mean": -0.17,
-        "wu_bias_median": 0.0,
-        "wu_corr": 0.17
-      },
-      "Hong Kong": {
-        "bias_since": "2026-08-04",
-        "om_bias_n": 7,
-        "om_bias_mean": -0.43,
-        "om_bias_median": -1.0,
-        "om_corr": 0.43,
-        "wu_bias_n": 0,
-        "wu_bias_mean": null,
-        "wu_bias_median": null,
-        "wu_corr": null
-      },
-      "Busan": {
-        "bias_since": "2026-08-04",
-        "om_bias_n": 1,
-        "om_bias_mean": 1.0,
-        "om_bias_median": 1.0,
-        "om_corr": -1.0,
-        "wu_bias_n": 1,
-        "wu_bias_mean": 1.0,
-        "wu_bias_median": 1.0,
-        "wu_corr": -1.0
-      },
-      "Tokyo": {
-        "bias_since": "2026-08-04",
-        "om_bias_n": 1,
-        "om_bias_mean": 0.0,
-        "om_bias_median": 0.0,
-        "om_corr": -0.0,
-        "wu_bias_n": 1,
-        "wu_bias_mean": -2.0,
-        "wu_bias_median": -2.0,
-        "wu_corr": 2.0
-      },
-      "Nyc": {
-        "bias_since": "2026-08-04",
-        "om_bias_n": 17,
-        "om_bias_mean": -0.32,
-        "om_bias_median": -0.28,
-        "om_corr": 0.32,
-        "wu_bias_n": 16,
-        "wu_bias_mean": -0.84,
-        "wu_bias_median": -0.83,
-        "wu_corr": 0.84
-      },
-      "Cape Town": {
-        "bias_since": "2026-08-04",
-        "om_bias_n": 1,
-        "om_bias_mean": -1.0,
-        "om_bias_median": -1.0,
-        "om_corr": 1.0,
-        "wu_bias_n": 1,
-        "wu_bias_mean": -1.0,
-        "wu_bias_median": -1.0,
-        "wu_corr": 1.0
-      },
-      "Chengdu": {
-        "bias_since": "2026-08-04",
-        "om_bias_n": 6,
-        "om_bias_mean": -0.33,
-        "om_bias_median": 0.0,
-        "om_corr": 0.33,
-        "wu_bias_n": 6,
-        "wu_bias_mean": 0.17,
-        "wu_bias_median": 0.0,
-        "wu_corr": -0.17
-      },
-      "Tel Aviv": {
-        "bias_since": "2026-08-04",
-        "om_bias_n": 1,
-        "om_bias_mean": 0.0,
-        "om_bias_median": 0.0,
-        "om_corr": -0.0,
-        "wu_bias_n": 0,
-        "wu_bias_mean": null,
-        "wu_bias_median": null,
-        "wu_corr": null
-      },
-      "Toronto": {
-        "bias_since": "2026-08-04",
-        "om_bias_n": 15,
-        "om_bias_mean": 0.73,
-        "om_bias_median": 1.0,
-        "om_corr": -0.73,
-        "wu_bias_n": 13,
-        "wu_bias_mean": 0.69,
-        "wu_bias_median": 1.0,
-        "wu_corr": -0.69
-      },
-      "Taipei": {
-        "bias_since": "2026-08-04",
-        "om_bias_n": 1,
-        "om_bias_mean": 0.0,
-        "om_bias_median": 0.0,
-        "om_corr": -0.0,
-        "wu_bias_n": 1,
+        "wu_bias_n": 3,
         "wu_bias_mean": 0.0,
         "wu_bias_median": 0.0,
         "wu_corr": -0.0
-      },
-      "Warsaw": {
-        "bias_since": "2026-08-04",
-        "om_bias_n": 6,
-        "om_bias_mean": 0.17,
-        "om_bias_median": 0.0,
-        "om_corr": -0.17,
-        "wu_bias_n": 5,
-        "wu_bias_mean": 0.2,
-        "wu_bias_median": 0.0,
-        "wu_corr": -0.2
-      },
-      "Milan": {
-        "bias_since": "2026-08-04",
-        "om_bias_n": 32,
-        "om_bias_mean": 0.44,
-        "om_bias_median": 0.0,
-        "om_corr": -0.44,
-        "wu_bias_n": 28,
-        "wu_bias_mean": 0.18,
-        "wu_bias_median": 1.0,
-        "wu_corr": -0.18
       },
       "Beijing": {
         "bias_since": "2026-08-04",
@@ -68525,27 +68437,104 @@
         "wu_bias_median": 0.0,
         "wu_corr": -0.0
       },
-      "Guangzhou": {
+      "Moscow": {
         "bias_since": "2026-08-04",
-        "om_bias_n": 5,
-        "om_bias_mean": 0.6,
-        "om_bias_median": 1.0,
-        "om_corr": -0.6,
-        "wu_bias_n": 5,
-        "wu_bias_mean": 0.0,
-        "wu_bias_median": 0.0,
-        "wu_corr": -0.0
+        "om_bias_n": 11,
+        "om_bias_mean": 0.27,
+        "om_bias_median": 0.0,
+        "om_corr": -0.27,
+        "wu_bias_n": 0,
+        "wu_bias_mean": null,
+        "wu_bias_median": null,
+        "wu_corr": null
       },
-      "Wuhan": {
+      "Dallas": {
+        "bias_since": "2026-08-04",
+        "om_bias_n": 18,
+        "om_bias_mean": 0.26,
+        "om_bias_median": 0.17,
+        "om_corr": -0.26,
+        "wu_bias_n": 16,
+        "wu_bias_mean": 0.11,
+        "wu_bias_median": 0.25,
+        "wu_corr": -0.11
+      },
+      "Panama City": {
+        "bias_since": "2026-08-04",
+        "om_bias_n": 1,
+        "om_bias_mean": 2.0,
+        "om_bias_median": 2.0,
+        "om_corr": -2.0,
+        "wu_bias_n": 1,
+        "wu_bias_mean": 1.0,
+        "wu_bias_median": 1.0,
+        "wu_corr": -1.0
+      },
+      "Warsaw": {
+        "bias_since": "2026-08-04",
+        "om_bias_n": 6,
+        "om_bias_mean": 0.17,
+        "om_bias_median": 0.0,
+        "om_corr": -0.17,
+        "wu_bias_n": 5,
+        "wu_bias_mean": 0.2,
+        "wu_bias_median": 0.0,
+        "wu_corr": -0.2
+      },
+      "Tokyo": {
         "bias_since": "2026-08-04",
         "om_bias_n": 1,
         "om_bias_mean": 0.0,
         "om_bias_median": 0.0,
         "om_corr": -0.0,
         "wu_bias_n": 1,
-        "wu_bias_mean": -1.0,
-        "wu_bias_median": -1.0,
-        "wu_corr": 1.0
+        "wu_bias_mean": -2.0,
+        "wu_bias_median": -2.0,
+        "wu_corr": 2.0
+      },
+      "Madrid": {
+        "bias_since": "2026-08-04",
+        "om_bias_n": 34,
+        "om_bias_mean": -0.03,
+        "om_bias_median": 0.0,
+        "om_corr": 0.03,
+        "wu_bias_n": 30,
+        "wu_bias_mean": -0.13,
+        "wu_bias_median": 0.0,
+        "wu_corr": 0.13
+      },
+      "Atlanta": {
+        "bias_since": "2026-08-04",
+        "om_bias_n": 24,
+        "om_bias_mean": 0.49,
+        "om_bias_median": 0.61,
+        "om_corr": -0.49,
+        "wu_bias_n": 23,
+        "wu_bias_mean": 0.88,
+        "wu_bias_median": 0.72,
+        "wu_corr": -0.88
+      },
+      "Kuala Lumpur": {
+        "bias_since": "2026-08-04",
+        "om_bias_n": 1,
+        "om_bias_mean": -2.0,
+        "om_bias_median": -2.0,
+        "om_corr": 2.0,
+        "wu_bias_n": 1,
+        "wu_bias_mean": -2.0,
+        "wu_bias_median": -2.0,
+        "wu_corr": 2.0
+      },
+      "Milan": {
+        "bias_since": "2026-08-04",
+        "om_bias_n": 32,
+        "om_bias_mean": 0.44,
+        "om_bias_median": 0.0,
+        "om_corr": -0.44,
+        "wu_bias_n": 28,
+        "wu_bias_mean": 0.18,
+        "wu_bias_median": 1.0,
+        "wu_corr": -0.18
       },
       "San Francisco": {
         "bias_since": "2026-08-04",
@@ -68558,16 +68547,38 @@
         "wu_bias_median": 0.72,
         "wu_corr": -0.71
       },
-      "Paris": {
+      "Guangzhou": {
         "bias_since": "2026-08-04",
-        "om_bias_n": 32,
-        "om_bias_mean": 0.09,
-        "om_bias_median": 0.0,
-        "om_corr": -0.09,
-        "wu_bias_n": 30,
-        "wu_bias_mean": -0.17,
+        "om_bias_n": 5,
+        "om_bias_mean": 0.6,
+        "om_bias_median": 1.0,
+        "om_corr": -0.6,
+        "wu_bias_n": 5,
+        "wu_bias_mean": 0.0,
         "wu_bias_median": 0.0,
-        "wu_corr": 0.17
+        "wu_corr": -0.0
+      },
+      "Nyc": {
+        "bias_since": "2026-08-04",
+        "om_bias_n": 17,
+        "om_bias_mean": -0.32,
+        "om_bias_median": -0.28,
+        "om_corr": 0.32,
+        "wu_bias_n": 16,
+        "wu_bias_mean": -0.84,
+        "wu_bias_median": -0.83,
+        "wu_corr": 0.84
+      },
+      "Buenos Aires": {
+        "bias_since": "2026-08-04",
+        "om_bias_n": 1,
+        "om_bias_mean": 1.0,
+        "om_bias_median": 1.0,
+        "om_corr": -1.0,
+        "wu_bias_n": 1,
+        "wu_bias_mean": 0.0,
+        "wu_bias_median": 0.0,
+        "wu_corr": -0.0
       },
       "Istanbul": {
         "bias_since": "2026-08-04",
@@ -68580,60 +68591,49 @@
         "wu_bias_median": null,
         "wu_corr": null
       },
-      "Moscow": {
+      "Wuhan": {
         "bias_since": "2026-08-04",
-        "om_bias_n": 11,
-        "om_bias_mean": 0.27,
+        "om_bias_n": 1,
+        "om_bias_mean": 0.0,
         "om_bias_median": 0.0,
-        "om_corr": -0.27,
+        "om_corr": -0.0,
+        "wu_bias_n": 1,
+        "wu_bias_mean": -1.0,
+        "wu_bias_median": -1.0,
+        "wu_corr": 1.0
+      },
+      "Austin": {
+        "bias_since": "2026-08-04",
+        "om_bias_n": 27,
+        "om_bias_mean": 0.04,
+        "om_bias_median": 0.06,
+        "om_corr": -0.04,
+        "wu_bias_n": 23,
+        "wu_bias_mean": -0.42,
+        "wu_bias_median": -0.06,
+        "wu_corr": 0.42
+      },
+      "Wellington": {
+        "bias_since": "2026-08-04",
+        "om_bias_n": 2,
+        "om_bias_mean": 0.5,
+        "om_bias_median": 0.5,
+        "om_corr": -0.5,
+        "wu_bias_n": 2,
+        "wu_bias_mean": 3.0,
+        "wu_bias_median": 3.0,
+        "wu_corr": -3.0
+      },
+      "Hong Kong": {
+        "bias_since": "2026-08-04",
+        "om_bias_n": 7,
+        "om_bias_mean": -0.43,
+        "om_bias_median": -1.0,
+        "om_corr": 0.43,
         "wu_bias_n": 0,
         "wu_bias_mean": null,
         "wu_bias_median": null,
         "wu_corr": null
-      },
-      "Shenzhen": {
-        "bias_since": "2026-08-04",
-        "om_bias_n": 3,
-        "om_bias_mean": 1.0,
-        "om_bias_median": 1.0,
-        "om_corr": -1.0,
-        "wu_bias_n": 3,
-        "wu_bias_mean": 0.67,
-        "wu_bias_median": 1.0,
-        "wu_corr": -0.67
-      },
-      "Seattle": {
-        "bias_since": "2026-08-04",
-        "om_bias_n": 22,
-        "om_bias_mean": 0.11,
-        "om_bias_median": 0.17,
-        "om_corr": -0.11,
-        "wu_bias_n": 20,
-        "wu_bias_mean": 0.49,
-        "wu_bias_median": 0.55,
-        "wu_corr": -0.49
-      },
-      "Chicago": {
-        "bias_since": "2026-08-04",
-        "om_bias_n": 11,
-        "om_bias_mean": 0.02,
-        "om_bias_median": 0.06,
-        "om_corr": -0.02,
-        "wu_bias_n": 9,
-        "wu_bias_mean": -0.27,
-        "wu_bias_median": -0.17,
-        "wu_corr": 0.27
-      },
-      "Atlanta": {
-        "bias_since": "2026-08-04",
-        "om_bias_n": 24,
-        "om_bias_mean": 0.49,
-        "om_bias_median": 0.61,
-        "om_corr": -0.49,
-        "wu_bias_n": 23,
-        "wu_bias_mean": 0.88,
-        "wu_bias_median": 0.72,
-        "wu_corr": -0.88
       }
     },
     "forecast_bias_since": "2026-08-04",
@@ -76106,7 +76106,7 @@
     "would_have_won_pct": 85.0,
     "total_pnl_if_bought": 5365.09,
     "pnl_n": 23797,
-    "resolutions_fetched": 5,
+    "resolutions_fetched": 0,
     "by_reason": [
       {
         "reason": "yes_price_max",
@@ -79277,7 +79277,7 @@
   },
   "timezone_skip_denylist": {
     "date": "2026-12-26",
-    "refreshed_at": "2026-12-26T00:01:40.405804+00:00",
+    "refreshed_at": "2026-12-26T01:01:42.311271+00:00",
     "bottom_n": 7,
     "min_count": 3,
     "min_count_floor": 3,
