@@ -1,0 +1,71 @@
+{
+  "run_at": "2026-12-26T22:46:16.716546+00:00",
+  "strategy": "highest_yes",
+  "selections": [],
+  "skipped_bought": [
+    {
+      "event_id": "1611321",
+      "city": "Seattle",
+      "market_id": "8021931",
+      "group_item_title": "50\u00b0F to 51\u00b0F",
+      "event_slug": "highest-temperature-in-seattle-on-december-26-2026",
+      "reason": "yes_price_max",
+      "selection_price": 0.988,
+      "yes_price_max": 0.7,
+      "forecast_temp_f": 51,
+      "forecast_temp_c": 11,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 46,
+      "forecast_wu_temp_c": 8,
+      "forecast_delta_c": 0.44
+    },
+    {
+      "event_id": "1611322",
+      "city": "Denver",
+      "market_id": "8021938",
+      "group_item_title": "42\u00b0F to 43\u00b0F",
+      "event_slug": "highest-temperature-in-denver-on-december-26-2026",
+      "reason": "yes_price_max",
+      "selection_price": 0.986,
+      "yes_price_max": 0.7,
+      "forecast_temp_f": 44,
+      "forecast_temp_c": 7,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 52,
+      "forecast_wu_temp_c": 11,
+      "forecast_delta_c": 0.89
+    },
+    {
+      "event_id": "1611323",
+      "city": "Los Angeles",
+      "market_id": "8021951",
+      "group_item_title": "70\u00b0F to 71\u00b0F",
+      "event_slug": "highest-temperature-in-los-angeles-on-december-26-2026",
+      "reason": "yes_price_max",
+      "selection_price": 0.9815,
+      "yes_price_max": 0.7,
+      "forecast_temp_f": 74,
+      "forecast_temp_c": 23,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 72,
+      "forecast_wu_temp_c": 22,
+      "forecast_delta_c": 1.33
+    },
+    {
+      "event_id": "1611324",
+      "city": "San Francisco",
+      "market_id": "8021964",
+      "group_item_title": "60\u00b0F to 61\u00b0F",
+      "event_slug": "highest-temperature-in-san-francisco-on-december-26-2026",
+      "reason": "yes_price_max",
+      "selection_price": 0.993,
+      "yes_price_max": 0.7,
+      "forecast_temp_f": 60,
+      "forecast_temp_c": 16,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 57,
+      "forecast_wu_temp_c": 14,
+      "forecast_delta_c": -0.11
+    }
+  ]
+}
