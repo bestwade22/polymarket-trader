@@ -1,0 +1,36 @@
+{
+  "run_at": "2026-12-26T05:45:54.706172+00:00",
+  "strategy": "highest_yes",
+  "selections": [],
+  "skipped_bought": [
+    {
+      "event_id": "1610462",
+      "city": "Tokyo",
+      "timezone": "Japan (UTC+9)",
+      "reason": "low_win_summary_timezone",
+      "forecast_temp_f": 50,
+      "forecast_temp_c": 10,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 45,
+      "forecast_wu_temp_c": 7
+    },
+    {
+      "event_id": "1610534",
+      "city": "Busan",
+      "market_id": "8020341",
+      "group_item_title": "0\u00b0C",
+      "reason": "has_full_position",
+      "held_shares": 10.0,
+      "held_market_id": "8020341",
+      "held_group_item_title": "0\u00b0C",
+      "target_share_count": 10,
+      "selection_price": 0.655,
+      "forecast_temp_f": 36,
+      "forecast_temp_c": 2,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 32,
+      "forecast_wu_temp_c": 0,
+      "forecast_delta_c": 2.0
+    }
+  ]
+}
