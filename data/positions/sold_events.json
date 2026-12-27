@@ -20294,5 +20294,21 @@
     "floor_price": 0.94,
     "current_mid": 0.43,
     "reason": "tier1"
+  },
+  {
+    "market_id": "0x02aa36a3f20452a380a234148a7d9c1d6c000b00000000000000000000000500",
+    "token_id": "1205366812440244432364076265791647507382961601242593222703084471289773032704",
+    "order_id": "0x324924cc094953df1e7a9b01954771c40557187eb8fc9eca784ee500b464fc40",
+    "sold_at": "2026-12-27T14:00:27.773142+00:00",
+    "action": "sell_order_placed",
+    "strategy": "sell_win",
+    "event_slug": "highest-temperature-in-milan-on-december-27-2026",
+    "price": 0.94,
+    "size": 10.0,
+    "avg_buy_price": 0.45,
+    "tier": "tier1",
+    "floor_price": 0.94,
+    "current_mid": 0.425,
+    "reason": "tier1"
   }
 ]
