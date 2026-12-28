@@ -18,7 +18,7 @@ def sample_local_minutes_in_window(
 ) -> list[tuple[int, int]]:
     """Return [(hour, minute), ...] for :15/:45 samples inside the local window.
 
-    Default window 14:00–16:00 → 14:15, 14:45, 15:15, 15:45.
+    Default window 14:30–16:30 → 14:45, 15:15, 15:45, 16:15.
     """
     start_total = start_hour * 60 + start_minute
     end_total = end_hour * 60 + end_minute

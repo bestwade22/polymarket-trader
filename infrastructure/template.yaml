@@ -72,10 +72,10 @@ Parameters:
     Default: '25'
   TradingWindowStartHour:
     Type: String
-    Default: '14:00'
+    Default: '14:30'
   TradingWindowEndHour:
     Type: String
-    Default: '16:00'
+    Default: '16:30'
   SignatureType:
     Type: String
     Default: '1'

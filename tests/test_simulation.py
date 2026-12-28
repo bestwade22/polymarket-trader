@@ -41,7 +41,7 @@ def test_sample_times_utc_for_event_new_york():
     locals_ = [
         s.astimezone(ZoneInfo("America/New_York")).strftime("%H:%M") for s in samples
     ]
-    assert locals_ == ["14:15", "14:45", "15:15", "15:45"]
+    assert locals_ == ["14:45", "15:15", "15:45", "16:15"]
 
 
 def test_default_sim_date_range():
