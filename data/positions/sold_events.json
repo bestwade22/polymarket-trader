@@ -20406,5 +20406,21 @@
     "floor_price": 0.94,
     "current_mid": 0.845,
     "reason": "tier1"
+  },
+  {
+    "market_id": "0x02d6ef2860957788ffae8f6898a371f060000b00000000000000000000000700",
+    "token_id": "1284381574975323784572371710632087486858993581440261606029986771278439122688",
+    "order_id": "0x7c76261584fc55ad4477a1146919343bdf984f131e2acbfc628dc86316b13f7d",
+    "sold_at": "2026-12-28T15:00:25.320552+00:00",
+    "action": "sell_order_placed",
+    "strategy": "sell_win",
+    "event_slug": "highest-temperature-in-warsaw-on-december-28-2026",
+    "price": 0.96,
+    "size": 10.0,
+    "avg_buy_price": 0.67,
+    "tier": "tier2",
+    "floor_price": 0.96,
+    "current_mid": 0.355,
+    "reason": "tier2"
   }
 ]
