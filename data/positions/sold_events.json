@@ -20358,5 +20358,21 @@
     "floor_price": 0.98,
     "current_mid": 0.505,
     "reason": "tier3"
+  },
+  {
+    "market_id": "0x02438b7a8627a4cafe22e7402b787444db000b00000000000000000000000200",
+    "token_id": "1023967096490537372638996384565991924021136028169174709114372967565365346816",
+    "order_id": "0x74fa4dcad4fb35e0df9b005147bdd0d6e1918e32f4f44ef93daa9685ace6b933",
+    "sold_at": "2026-12-28T08:00:27.877851+00:00",
+    "action": "sell_order_placed",
+    "strategy": "sell_win",
+    "event_slug": "highest-temperature-in-chongqing-on-december-28-2026",
+    "price": 0.96,
+    "size": 10.0,
+    "avg_buy_price": 0.44,
+    "tier": "tier2",
+    "floor_price": 0.96,
+    "current_mid": 0.15,
+    "reason": "tier2"
   }
 ]
