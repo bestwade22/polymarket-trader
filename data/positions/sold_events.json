@@ -20438,5 +20438,21 @@
     "floor_price": 0.98,
     "current_mid": 0.495,
     "reason": "tier3"
+  },
+  {
+    "market_id": "0x02c793b0040bb1dda3770a71d6990b4dc8000b00000000000000000000000400",
+    "token_id": "1257247565147083013211410932659884914096891061011105782063675099759360607232",
+    "order_id": "0x2d6609df6a2ec1e8afab96a09ebedac66935102424f4fe4e30d27d12221e2f34",
+    "sold_at": "2026-12-28T20:00:27.929863+00:00",
+    "action": "sell_order_placed",
+    "strategy": "sell_win",
+    "event_slug": "highest-temperature-in-nyc-on-december-28-2026",
+    "price": 0.94,
+    "size": 10.0,
+    "avg_buy_price": 0.68,
+    "tier": "tier1",
+    "floor_price": 0.94,
+    "current_mid": 0.465,
+    "reason": "tier1"
   }
 ]
