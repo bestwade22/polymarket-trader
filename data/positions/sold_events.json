@@ -20470,5 +20470,37 @@
     "floor_price": 0.94,
     "current_mid": 0.215,
     "reason": "tier1"
+  },
+  {
+    "market_id": "0x021b86a39e2d1c100b913468b07667d654000b00000000000000000000000600",
+    "token_id": "953259813055224939631593289614219456615804349596913164547063225106097505792",
+    "order_id": "0xd51146d3b3c1ffd354100a892421ecb84550c8079710ad82554ca5e564b83921",
+    "sold_at": "2026-12-30T14:00:26.220918+00:00",
+    "action": "sell_order_placed",
+    "strategy": "sell_win",
+    "event_slug": "highest-temperature-in-munich-on-december-30-2026",
+    "price": 0.94,
+    "size": 10.0,
+    "avg_buy_price": 0.64,
+    "tier": "tier1",
+    "floor_price": 0.94,
+    "current_mid": 0.555,
+    "reason": "tier1"
+  },
+  {
+    "market_id": "0x0295431396d9a65c3e683685eb1542b68b000b00000000000000000000000500",
+    "token_id": "1168348854949113388747651152817139033147156057095813249780328918859638637824",
+    "order_id": "0x52137b246faa0aea32226c3131d41cf8bd4654d8022a016441bdfe695985ff43",
+    "sold_at": "2026-12-30T14:00:27.893711+00:00",
+    "action": "sell_order_placed",
+    "strategy": "sell_win",
+    "event_slug": "highest-temperature-in-madrid-on-december-30-2026",
+    "price": 0.94,
+    "size": 10.0,
+    "avg_buy_price": 0.43,
+    "tier": "tier1",
+    "floor_price": 0.94,
+    "current_mid": 0.32,
+    "reason": "tier1"
   }
 ]
