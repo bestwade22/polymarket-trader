@@ -20598,5 +20598,37 @@
     "floor_price": 0.94,
     "current_mid": 0.55,
     "reason": "tier1"
+  },
+  {
+    "market_id": "0x02dfc41e573c6b1d890634ab99cf00553c000b00000000000000000000000400",
+    "token_id": "1299986152881507518556058704440443193713588518678465790717347028142523417600",
+    "order_id": "0xc5af6858b1e4f21e6de36c5d1355f1f3f8a8ae6cb13dbc9ab5ab9a5d1e09c1bd",
+    "sold_at": "2026-12-31T22:00:27.498672+00:00",
+    "action": "sell_order_placed",
+    "strategy": "sell_win",
+    "event_slug": "highest-temperature-in-austin-on-december-31-2026",
+    "price": 0.96,
+    "size": 9.7184,
+    "avg_buy_price": 0.54,
+    "tier": "tier2",
+    "floor_price": 0.96,
+    "current_mid": 0.96,
+    "reason": "tier2"
+  },
+  {
+    "market_id": "0x024d6d1c00000de977c346113dc5d3b840000b00000000000000000000000200",
+    "token_id": "1041425966384797577491161593493673995787401677498849504829191872789784560128",
+    "order_id": "0xc5906367e3e40c52828051f7ec1b771239f7fcaddff198ea058b02335f8e7afc",
+    "sold_at": "2026-12-31T22:00:29.047462+00:00",
+    "action": "sell_order_placed",
+    "strategy": "sell_win",
+    "event_slug": "highest-temperature-in-dallas-on-december-31-2026",
+    "price": 0.96,
+    "size": 10.0,
+    "avg_buy_price": 0.52,
+    "tier": "tier2",
+    "floor_price": 0.96,
+    "current_mid": 0.26,
+    "reason": "tier2"
   }
 ]
