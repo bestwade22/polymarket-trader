@@ -20646,5 +20646,21 @@
     "floor_price": 0.94,
     "current_mid": 0.105,
     "reason": "tier1"
+  },
+  {
+    "market_id": "0x027a4b6d6396d5cd61363dcdff2ae66200000b00000000000000000000000600",
+    "token_id": "1120701619167658539739223845486704152691112677872467348065857453497251792384",
+    "order_id": "0xe0af7eb874db83f32f26698586ec436fcf609f01d5efd6c98079780c5dc09e19",
+    "sold_at": "2027-01-01T21:00:26.587274+00:00",
+    "action": "sell_order_placed",
+    "strategy": "sell_win",
+    "event_slug": "highest-temperature-in-austin-on-january-1-2027",
+    "price": 0.94,
+    "size": 10.0,
+    "avg_buy_price": 0.58,
+    "tier": "tier1",
+    "floor_price": 0.94,
+    "current_mid": 0.69,
+    "reason": "tier1"
   }
 ]
