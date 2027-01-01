@@ -1,0 +1,72 @@
+{
+  "run_at": "2027-01-01T11:16:17.415409+00:00",
+  "strategy": "highest_yes",
+  "selections": [],
+  "skipped_bought": [
+    {
+      "event_id": "1639862",
+      "city": "Ankara",
+      "event_slug": "highest-temperature-in-ankara-on-january-1-2027",
+      "reason": "clob_gamma_disagree",
+      "group_item_title": "7\u00b0C",
+      "market_id": "8134601",
+      "clob_mid_price": 0.475,
+      "gamma_title": "8\u00b0C",
+      "gamma_price": 0.425,
+      "forecast_temp_f": 45,
+      "forecast_temp_c": 7,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 43,
+      "forecast_wu_temp_c": 6,
+      "forecast_delta_c": 0.0
+    },
+    {
+      "event_id": "1639946",
+      "city": "Moscow",
+      "market_id": "8134900",
+      "group_item_title": "2\u00b0C",
+      "event_slug": "highest-temperature-in-moscow-on-january-1-2027",
+      "reason": "yes_price_max",
+      "selection_price": 0.785,
+      "yes_price_max": 0.7,
+      "forecast_temp_f": 37,
+      "forecast_temp_c": 3,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 37,
+      "forecast_wu_temp_c": 3,
+      "forecast_delta_c": 1.0
+    },
+    {
+      "event_id": "1639947",
+      "city": "Istanbul",
+      "market_id": "8134912",
+      "group_item_title": "14\u00b0C",
+      "event_slug": "highest-temperature-in-istanbul-on-january-1-2027",
+      "reason": "yes_price_max",
+      "selection_price": 0.805,
+      "yes_price_max": 0.7,
+      "forecast_temp_f": 57,
+      "forecast_temp_c": 14,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 57,
+      "forecast_wu_temp_c": 14,
+      "forecast_delta_c": 0.0
+    },
+    {
+      "event_id": "1639952",
+      "city": "Jeddah",
+      "market_id": "8134965",
+      "group_item_title": "31\u00b0C",
+      "event_slug": "highest-temperature-in-jeddah-on-january-1-2027",
+      "reason": "yes_price_max",
+      "selection_price": 0.935,
+      "yes_price_max": 0.7,
+      "forecast_temp_f": 90,
+      "forecast_temp_c": 32,
+      "forecast_source": "weather_com",
+      "forecast_wu_temp_f": 88,
+      "forecast_wu_temp_c": 31,
+      "forecast_delta_c": 1.0
+    }
+  ]
+}
