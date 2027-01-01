@@ -20630,5 +20630,21 @@
     "floor_price": 0.96,
     "current_mid": 0.26,
     "reason": "tier2"
+  },
+  {
+    "market_id": "0x02ff83cd68914271c611738c6576bfe7b8000b00000000000000000000000400",
+    "token_id": "1356081365257751756340576752263568657292589491441298181349701479186816828416",
+    "order_id": "0x32f302b75f9eb5b8ad8c742e8c5d27145a01ba534e68ad64aac105551a8f3fef",
+    "sold_at": "2027-01-01T14:00:27.654899+00:00",
+    "action": "sell_order_placed",
+    "strategy": "sell_win",
+    "event_slug": "highest-temperature-in-madrid-on-january-1-2027",
+    "price": 0.94,
+    "size": 10.0,
+    "avg_buy_price": 0.69,
+    "tier": "tier1",
+    "floor_price": 0.94,
+    "current_mid": 0.105,
+    "reason": "tier1"
   }
 ]
